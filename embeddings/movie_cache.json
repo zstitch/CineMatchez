@@ -622,5 +622,169 @@
     "director": "Rajkumar Hirani",
     "actors": "Aamir Khan, Anushka Sharma, Sanjay Dutt",
     "imdb_url": "https://www.imdb.com/title/tt2338151"
+  },
+  "Plan 9 from Outer Space (1959)": {
+    "title": "Plan 9 from Outer Space",
+    "year": "1959",
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGM4Y2MwMzktODg3MS00ZjVkLTk2NGMtY2Y0M2Y2MWQ0ZDBiXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "Evil aliens attack Earth and set their terrible \"Plan 9\" into action. As the aliens resurrect the dead of the Earth, the lives of the living are in danger.",
+    "imdb_rating": "3.9",
+    "runtime": "79 min",
+    "director": "Edward D. Wood Jr.",
+    "actors": "Gregory Walcott, Tom Keene, Mona McKinnon",
+    "imdb_url": "https://www.imdb.com/title/tt0052077"
+  },
+  "The Amazing Spider-Man 2 (2014)": {
+    "title": "The Amazing Spider-Man 2",
+    "year": "2014",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTA5NDYxNTg0OV5BMl5BanBnXkFtZTgwODE5NzU1MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "When New York is put under siege by Oscorp, it is up to Spider-Man to save the city he swore to protect as well as his loved ones.",
+    "imdb_rating": "6.6",
+    "runtime": "142 min",
+    "director": "Marc Webb",
+    "actors": "Andrew Garfield, Emma Stone, Jamie Foxx",
+    "imdb_url": "https://www.imdb.com/title/tt1872181"
+  },
+  "Spider-Man (2002)": {
+    "title": "Spider-Man",
+    "year": "2002",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWM0OWVmNTEtNWVkOS00MzgyLTkyMzgtMmE2ZTZiNjY4MmFiXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "plot": "A shy teenager is bitten by a genetically modified spider and uses his new spider-like abilities to fight injustice as a masked superhero.",
+    "imdb_rating": "7.4",
+    "runtime": "121 min",
+    "director": "Sam Raimi",
+    "actors": "Tobey Maguire, Kirsten Dunst, Willem Dafoe",
+    "imdb_url": "https://www.imdb.com/title/tt0145487"
+  },
+  "Untitled Spider-Man Reboot (2017)": {
+    "title": "Untitled Spider-Man Reboot",
+    "year": "2017",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Spider-Man 2 (2004)": {
+    "title": "Spider-Man 2",
+    "year": "2004",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQ0YTQyYTgtNWI2YS00NTE2LWJmNDItNTFlMTUwNmFlZTM0XkEyXkFqcGc@._V1_QL75_UY562_CR15,0,380,562_.jpg",
+    "plot": "Peter Parker is beset with troubles in his failing personal life as he battles a former brilliant scientist named Otto Octavius.",
+    "imdb_rating": "7.5",
+    "runtime": "127 min",
+    "director": "Sam Raimi",
+    "actors": "Tobey Maguire, Kirsten Dunst, Alfred Molina",
+    "imdb_url": "https://www.imdb.com/title/tt0316654"
+  },
+  "Spider-Man 3 (2007)": {
+    "title": "Spider-Man 3",
+    "year": "2007",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BODE2NzNhMDctYjUzMC00Y2M5LWI2Y2EtODJkZTFjN2Y5ODlmXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "A strange black entity from another world bonds with Peter Parker and causes inner turmoil as he contends with new villains, temptations, and revenge.",
+    "imdb_rating": "6.3",
+    "runtime": "139 min",
+    "director": "Sam Raimi",
+    "actors": "Tobey Maguire, Kirsten Dunst, Topher Grace",
+    "imdb_url": "https://www.imdb.com/title/tt0413300"
+  },
+  "Spider (2002)": {
+    "title": "Spider",
+    "year": "2002",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTllODI2MWUtMDM2Mi00OTVkLTgyZWItOGFlZGQyZTRmZjhjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A mentally disturbed man takes residence in a halfway house. His mind gradually slips back into the realm created by his illness, where he replays a key part of his childhood.",
+    "imdb_rating": "6.7",
+    "runtime": "98 min",
+    "director": "David Cronenberg",
+    "actors": "Ralph Fiennes, Miranda Richardson, Gabriel Byrne",
+    "imdb_url": "https://www.imdb.com/title/tt0278731"
+  },
+  "Amazing Spider-Man, The (2012)": {
+    "title": "The Amazing Spider-Man",
+    "year": "2012",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMyOTM4MDMxNV5BMl5BanBnXkFtZTcwNjIyNzExOA@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "After Peter Parker is bitten by a genetically altered spider, he gains newfound, spider-like powers and ventures out to save the city from the machinations of a mysterious reptilian foe.",
+    "imdb_rating": "7.0",
+    "runtime": "136 min",
+    "director": "Marc Webb",
+    "actors": "Andrew Garfield, Emma Stone, Rhys Ifans",
+    "imdb_url": "https://www.imdb.com/title/tt0948470"
+  },
+  "Iron Man (2008)": {
+    "title": "Iron Man",
+    "year": "2008",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTczNTI2ODUwOF5BMl5BanBnXkFtZTcwMTU0NTIzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+    "imdb_rating": "7.9",
+    "runtime": "126 min",
+    "director": "Jon Favreau",
+    "actors": "Robert Downey Jr., Gwyneth Paltrow, Terrence Howard",
+    "imdb_url": "https://www.imdb.com/title/tt0371746"
+  },
+  "Iron Man 3 (2013)": {
+    "title": "Iron Man 3",
+    "year": "2013",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIzMzAzMjQyM15BMl5BanBnXkFtZTcwNzM2NjcyOQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+    "imdb_rating": "7.1",
+    "runtime": "130 min",
+    "director": "Shane Black",
+    "actors": "Robert Downey Jr., Guy Pearce, Gwyneth Paltrow",
+    "imdb_url": "https://www.imdb.com/title/tt1300854"
   }
 }

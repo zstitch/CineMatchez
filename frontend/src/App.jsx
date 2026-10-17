@@ -15,7 +15,8 @@ import {
   Filter, 
   SlidersHorizontal,
   TrendingUp,
-  Play
+  Play,
+  Tv
 } from 'lucide-react';
 
 const API_BASE = (() => {
@@ -161,6 +162,61 @@ export default function App() {
     if (!movie) return '#';
     const queryStr = `${movie.title} ${movie.year || ''} official trailer`;
     return `https://www.youtube.com/results?search_query=${encodeURIComponent(queryStr)}`;
+  };
+
+  const getStreamingProviders = (title, year) => {
+    const encoded = encodeURIComponent(title || '');
+    const movieWithYear = encodeURIComponent(`${title || ''} ${year || ''}`.trim());
+    return [
+      {
+        id: 'google',
+        name: 'Google Watch',
+        tag: 'Live Aggregator',
+        color: '#4285F4',
+        url: `https://www.google.com/search?q=${encodeURIComponent(`watch ${title || ''} ${year || ''} movie online`)}`,
+        icon: 'G'
+      },
+      {
+        id: 'justwatch',
+        name: 'JustWatch',
+        tag: 'Streaming Guide',
+        color: '#f59e0b',
+        url: `https://www.justwatch.com/us/search?q=${encoded}`,
+        icon: 'JW'
+      },
+      {
+        id: 'netflix',
+        name: 'Netflix',
+        tag: 'Search Catalog',
+        color: '#E50914',
+        url: `https://www.google.com/search?q=${encodeURIComponent(`watch ${title || ''} ${year || ''} netflix`)}`,
+        icon: 'N'
+      },
+      {
+        id: 'prime',
+        name: 'Prime Video',
+        tag: 'Search Catalog',
+        color: '#00A8E1',
+        url: `https://www.google.com/search?q=${encodeURIComponent(`watch ${title || ''} ${year || ''} prime video`)}`,
+        icon: 'Prime'
+      },
+      {
+        id: 'appletv',
+        name: 'Apple TV',
+        tag: 'Rent / Buy',
+        color: '#f8fafc',
+        url: `https://tv.apple.com/search?term=${encoded}`,
+        icon: ''
+      },
+      {
+        id: 'youtube',
+        name: 'YouTube Movies',
+        tag: 'Rent / Buy',
+        color: '#ef4444',
+        url: `https://www.youtube.com/results?search_query=${movieWithYear}+full+movie`,
+        icon: '▶'
+      }
+    ];
   };
 
   const toggleWatchlist = (movie, e) => {
@@ -651,6 +707,51 @@ export default function App() {
                 <div className="modal-info-item">
                   <h4>Cast</h4>
                   <p>{selectedMovie.actors || "Unknown"}</p>
+                </div>
+              </div>
+
+              {/* Where to Watch / Streaming Platforms (Symmetrical Hub) */}
+              <div className="streaming-section">
+                <div className="streaming-header">
+                  <div className="streaming-title-wrap">
+                    <Tv size={15} color="#818cf8" />
+                    <span className="streaming-section-title">
+                      Where to Watch
+                    </span>
+                  </div>
+                  <a
+                    href={`https://www.justwatch.com/us/search?q=${encodeURIComponent(selectedMovie.title)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="justwatch-check-btn"
+                    title="Check live streaming and rental availability on JustWatch"
+                  >
+                    <span>Check on JustWatch</span>
+                    <ExternalLink size={12} />
+                  </a>
+                </div>
+
+                <div className="streaming-grid">
+                  {getStreamingProviders(selectedMovie.title, selectedMovie.year).map(provider => (
+                    <a
+                      key={provider.id}
+                      href={provider.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`provider-card provider-${provider.id}`}
+                      style={{ '--provider-color': provider.color }}
+                      title={`Search "${selectedMovie.title}" on ${provider.name}`}
+                    >
+                      <div className="provider-logo-badge">
+                        <span className="provider-brand-letter">{provider.icon}</span>
+                      </div>
+                      <div className="provider-info">
+                        <span className="provider-name">{provider.name}</span>
+                        <span className="provider-tag">{provider.tag}</span>
+                      </div>
+                      <ExternalLink size={12} className="provider-arrow" />
+                    </a>
+                  ))}
                 </div>
               </div>
 
