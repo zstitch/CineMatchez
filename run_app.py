@@ -2,7 +2,16 @@ import sys
 import os
 import time
 import subprocess
+import webbrowser
 import requests
+
+# Ensure proper Unicode/emoji handling on Windows consoles
+if sys.platform == "win32":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
 
 def main():
     print("=" * 60)
@@ -57,6 +66,13 @@ def main():
         print("   👉 Modern React UI:    http://localhost:5173 (Dev with Hot-Reload)")
         print("   👉 Production Build:   http://127.0.0.1:8000 (Served via FastAPI)")
         print("   👉 Swagger API Docs:   http://127.0.0.1:8000/docs")
+
+        # Automatically open frontend in default browser
+        try:
+            time.sleep(1)
+            webbrowser.open("http://localhost:5173")
+        except Exception:
+            pass
 
     print("\nPress Ctrl+C to terminate both services.\n")
 

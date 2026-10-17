@@ -8,17 +8,14 @@ import {
   Star, 
   Calendar, 
   Clock, 
-  User, 
-  Users, 
   Bookmark, 
   BookmarkCheck, 
   ExternalLink, 
   Info, 
   Filter, 
   SlidersHorizontal,
-  ChevronRight,
   TrendingUp,
-  Heart
+  Play
 } from 'lucide-react';
 
 const API_BASE = (() => {
@@ -111,14 +108,14 @@ export default function App() {
     }
   };
 
-  const handleRecommend = async (searchPrompt, count = topK, genre = selectedGenre) => {
+  const handleRecommend = async (searchPrompt, count = topK, genre = selectedGenre, displayLabel = null) => {
     const textToSearch = (searchPrompt !== undefined ? searchPrompt : query).trim();
     if (!textToSearch) return;
 
     setViewMode('recommendations');
     setLoading(true);
     setError(null);
-    setActiveQuery(textToSearch);
+    setActiveQuery(displayLabel || textToSearch);
 
     try {
       const res = await fetch(`${API_BASE}/recommend`, {
@@ -144,6 +141,26 @@ export default function App() {
     } finally {
       setLoading(false);
     }
+  };
+
+  const handleFindSimilar = (movie) => {
+    if (!movie) return;
+    setSelectedMovie(null);
+    window.scrollTo({ top: 380, behavior: 'smooth' });
+
+    // Combine title, genres, and plot for deep semantic matching
+    const genresStr = (movie.genres || []).join(' ');
+    const plotSnippet = movie.plot && movie.plot !== 'N/A' ? movie.plot : '';
+    const semanticQuery = `${movie.title} ${genresStr} ${plotSnippet}`.trim();
+
+    setQuery(movie.title);
+    handleRecommend(semanticQuery, topK, 'All', `Similar to "${movie.title}"`);
+  };
+
+  const getTrailerUrl = (movie) => {
+    if (!movie) return '#';
+    const queryStr = `${movie.title} ${movie.year || ''} official trailer`;
+    return `https://www.youtube.com/results?search_query=${encodeURIComponent(queryStr)}`;
   };
 
   const toggleWatchlist = (movie, e) => {
@@ -638,19 +655,36 @@ export default function App() {
               </div>
 
               <div className="modal-footer">
-                <button
-                  className={`search-submit-btn ${isMovieInWatchlist(selectedMovie) ? 'active' : ''}`}
-                  style={{
-                    background: isMovieInWatchlist(selectedMovie) 
-                      ? '#f43f5e' 
-                      : 'rgba(255, 255, 255, 0.1)',
-                    boxShadow: 'none'
-                  }}
-                  onClick={() => toggleWatchlist(selectedMovie)}
+                <a
+                  href={getTrailerUrl(selectedMovie)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="modal-action-btn trailer-btn"
+                  title="Watch official trailer on YouTube"
                 >
-                  <Bookmark size={16} />
+                  <Play size={16} fill="currentColor" />
+                  <span>Watch Trailer</span>
+                </a>
+
+                <button
+                  type="button"
+                  className="modal-action-btn similar-btn"
+                  onClick={() => handleFindSimilar(selectedMovie)}
+                  title="Discover films with similar plot, themes and mood"
+                >
+                  <Sparkles size={16} />
+                  <span>Similar Movies</span>
+                </button>
+
+                <button
+                  type="button"
+                  className={`modal-action-btn watchlist-action-btn ${isMovieInWatchlist(selectedMovie) ? 'active' : ''}`}
+                  onClick={() => toggleWatchlist(selectedMovie)}
+                  title={isMovieInWatchlist(selectedMovie) ? "Remove from your watchlist" : "Save to your watchlist"}
+                >
+                  {isMovieInWatchlist(selectedMovie) ? <BookmarkCheck size={16} /> : <Bookmark size={16} />}
                   <span>
-                    {isMovieInWatchlist(selectedMovie) ? 'Remove from Watchlist' : 'Add to Watchlist'}
+                    {isMovieInWatchlist(selectedMovie) ? 'In Watchlist' : 'Add to Watchlist'}
                   </span>
                 </button>
 
@@ -659,11 +693,11 @@ export default function App() {
                     href={selectedMovie.imdb_url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="imdb-link-btn"
-                    style={{ padding: '0.85rem 1.4rem', fontSize: '0.95rem' }}
+                    className="modal-action-btn imdb-btn"
+                    title="View full film credits and reviews on IMDb"
                   >
-                    <span>IMDb Page</span>
-                    <ExternalLink size={16} />
+                    <span>IMDb</span>
+                    <ExternalLink size={15} />
                   </a>
                 )}
               </div>
