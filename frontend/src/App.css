@@ -1046,9 +1046,10 @@
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 
-.provider-google .provider-logo-badge {
+.provider-googleplay .provider-logo-badge {
   background: #4285F4;
   color: #ffffff;
+  font-size: 0.65rem;
 }
 
 .provider-justwatch .provider-logo-badge {

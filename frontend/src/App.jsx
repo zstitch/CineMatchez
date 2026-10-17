@@ -164,18 +164,9 @@ export default function App() {
     return `https://www.youtube.com/results?search_query=${encodeURIComponent(queryStr)}`;
   };
 
-  const getStreamingProviders = (title, year) => {
+  const getStreamingProviders = (title) => {
     const encoded = encodeURIComponent(title || '');
-    const movieWithYear = encodeURIComponent(`${title || ''} ${year || ''}`.trim());
     return [
-      {
-        id: 'google',
-        name: 'Google Watch',
-        tag: 'Live Aggregator',
-        color: '#4285F4',
-        url: `https://www.google.com/search?q=${encodeURIComponent(`watch ${title || ''} ${year || ''} movie online`)}`,
-        icon: 'G'
-      },
       {
         id: 'justwatch',
         name: 'JustWatch',
@@ -189,7 +180,7 @@ export default function App() {
         name: 'Netflix',
         tag: 'Search Catalog',
         color: '#E50914',
-        url: `https://www.google.com/search?q=${encodeURIComponent(`watch ${title || ''} ${year || ''} netflix`)}`,
+        url: `https://www.netflix.com/search?q=${encoded}`,
         icon: 'N'
       },
       {
@@ -197,7 +188,7 @@ export default function App() {
         name: 'Prime Video',
         tag: 'Search Catalog',
         color: '#00A8E1',
-        url: `https://www.google.com/search?q=${encodeURIComponent(`watch ${title || ''} ${year || ''} prime video`)}`,
+        url: `https://www.primevideo.com/search/ref=atv_nb_sr?phrase=${encoded}`,
         icon: 'Prime'
       },
       {
@@ -205,15 +196,23 @@ export default function App() {
         name: 'Apple TV',
         tag: 'Rent / Buy',
         color: '#f8fafc',
-        url: `https://tv.apple.com/search?term=${encoded}`,
+        url: `https://tv.apple.com/us/search?term=${encoded}`,
         icon: ''
       },
       {
-        id: 'youtube',
-        name: 'YouTube Movies',
+        id: 'googleplay',
+        name: 'Google Play',
         tag: 'Rent / Buy',
+        color: '#4285F4',
+        url: `https://play.google.com/store/search?q=${encoded}&c=movies`,
+        icon: 'Play'
+      },
+      {
+        id: 'youtube',
+        name: 'YouTube',
+        tag: 'Movies / Rent',
         color: '#ef4444',
-        url: `https://www.youtube.com/results?search_query=${movieWithYear}+full+movie`,
+        url: `https://www.youtube.com/results?search_query=${encoded}+movie`,
         icon: '▶'
       }
     ];
@@ -732,7 +731,7 @@ export default function App() {
                 </div>
 
                 <div className="streaming-grid">
-                  {getStreamingProviders(selectedMovie.title, selectedMovie.year).map(provider => (
+                  {getStreamingProviders(selectedMovie.title).map(provider => (
                     <a
                       key={provider.id}
                       href={provider.url}
