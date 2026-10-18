@@ -170,7 +170,7 @@ app.add_middleware(
 # --- 5. Request & Response Schemas ---
 class QueryRequest(BaseModel):
     query: str = Field(..., description="Natural language description or mood of the movie to find", min_length=1)
-    top_k: int = Field(6, ge=1, le=20, description="Number of movie recommendations to return")
+    top_k: int = Field(12, ge=1, le=100, description="Number of movie recommendations to return")
     genre_filter: Optional[str] = Field(None, description="Optional genre to filter by (e.g. 'Sci-Fi', 'Comedy')")
 
 class MovieItem(BaseModel):

@@ -16,7 +16,9 @@ import {
   SlidersHorizontal,
   TrendingUp,
   Play,
-  Tv
+  Tv,
+  ChevronLeft,
+  ChevronRight
 } from 'lucide-react';
 
 const API_BASE = (() => {
@@ -34,11 +36,13 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   
-  // Settings & Filters
+  // Settings, Filters & Pagination
   const [genres, setGenres] = useState(['All']);
   const [selectedGenre, setSelectedGenre] = useState('All');
-  const topK = 10;
   const [sortBy, setSortBy] = useState('match'); // 'match' | 'rating' | 'year'
+  const [currentPage, setCurrentPage] = useState(1);
+  const MOVIES_PER_PAGE = 12;
+  const FETCH_COUNT = 36;
   
   // Backend Diagnostics
   const [backendHealth, setBackendHealth] = useState({ live: false, data: null });
@@ -71,7 +75,7 @@ export default function App() {
     checkHealth();
     loadGenres();
     // Load initial default recommendations for instant rich view
-    handleRecommend("interstellar deep space and time dilation", 10, 'All');
+    handleRecommend("interstellar deep space and time dilation", FETCH_COUNT, 'All');
   }, []);
 
   // Keyboard shortcut: Escape to close modal
@@ -109,11 +113,12 @@ export default function App() {
     }
   };
 
-  const handleRecommend = async (searchPrompt, count = topK, genre = selectedGenre, displayLabel = null) => {
+  const handleRecommend = async (searchPrompt, count = FETCH_COUNT, genre = selectedGenre, displayLabel = null) => {
     const textToSearch = (searchPrompt !== undefined ? searchPrompt : query).trim();
     if (!textToSearch) return;
 
     setViewMode('recommendations');
+    setCurrentPage(1);
     setLoading(true);
     setError(null);
     setActiveQuery(displayLabel || textToSearch);
@@ -155,7 +160,7 @@ export default function App() {
     const semanticQuery = `${movie.title} ${genresStr} ${plotSnippet}`.trim();
 
     setQuery(movie.title);
-    handleRecommend(semanticQuery, topK, 'All', `Similar to "${movie.title}"`);
+    handleRecommend(semanticQuery, FETCH_COUNT, 'All', `Similar to "${movie.title}"`);
   };
 
   const getTrailerUrl = (movie) => {
@@ -198,6 +203,22 @@ export default function App() {
       return (b.match_percentage || 0) - (a.match_percentage || 0);
     });
   }, [results, watchlist, viewMode, sortBy]);
+
+  // Symmetrical Pagination: exactly 12 movies per page
+  const totalPages = Math.max(1, Math.ceil(sortedMovies.length / MOVIES_PER_PAGE));
+  const paginatedMovies = useMemo(() => {
+    const start = (currentPage - 1) * MOVIES_PER_PAGE;
+    return sortedMovies.slice(start, start + MOVIES_PER_PAGE);
+  }, [sortedMovies, currentPage]);
+
+  const handlePageChange = (page) => {
+    if (page < 1 || page > totalPages || page === currentPage) return;
+    setCurrentPage(page);
+    const anchor = document.getElementById('results-header-anchor');
+    if (anchor) {
+      anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
   // Quick Inspiration Prompts
   const inspirationPrompts = [
@@ -270,7 +291,7 @@ export default function App() {
               className="search-box"
               onSubmit={(e) => {
                 e.preventDefault();
-                handleRecommend(query, topK, selectedGenre);
+                handleRecommend(query, FETCH_COUNT, selectedGenre);
               }}
             >
               <div className="search-icon-adornment">
@@ -318,7 +339,7 @@ export default function App() {
                   className={`chip-btn ${query === item.prompt ? 'active' : ''}`}
                   onClick={() => {
                     setQuery(item.prompt);
-                    handleRecommend(item.prompt, topK, selectedGenre);
+                    handleRecommend(item.prompt, FETCH_COUNT, selectedGenre);
                   }}
                 >
                   <span>{item.label}</span>
@@ -340,7 +361,7 @@ export default function App() {
                 onChange={(e) => {
                   const val = e.target.value;
                   setSelectedGenre(val);
-                  if (activeQuery) handleRecommend(activeQuery, topK, val);
+                  if (activeQuery) handleRecommend(activeQuery, FETCH_COUNT, val);
                 }}
               >
                 {genres.map(g => (
@@ -368,7 +389,7 @@ export default function App() {
         </section>
 
         {/* Results Header */}
-        <div className="results-header">
+        <div className="results-header" id="results-header-anchor">
           <div>
             <h2 className="results-title">
               {viewMode === 'watchlist' ? (
@@ -381,7 +402,9 @@ export default function App() {
             </h2>
           </div>
           <span className="results-count-badge">
-            {sortedMovies.length} movies displayed
+            {viewMode === 'watchlist' 
+              ? `${sortedMovies.length} movies saved` 
+              : `Page ${currentPage} of ${totalPages} (${sortedMovies.length} total)`}
           </span>
         </div>
 
@@ -417,11 +440,11 @@ export default function App() {
           </div>
         )}
 
-        {/* Movie Grid */}
+        {/* Movie Grid (Strict 12 Symmetrical Recommendations) */}
         <div className="movies-grid">
           {loading ? (
             // Shimmer Skeleton Loaders preserving exact 2:3 proportions
-            Array.from({ length: topK }).map((_, i) => (
+            Array.from({ length: MOVIES_PER_PAGE }).map((_, i) => (
               <div key={i} className="skeleton-card">
                 <div className="skeleton-poster skeleton-shimmer" />
                 <div className="skeleton-body">
@@ -433,7 +456,7 @@ export default function App() {
               </div>
             ))
           ) : (
-            sortedMovies.map((movie) => {
+            paginatedMovies.map((movie) => {
               const inWatchlist = isMovieInWatchlist(movie);
               const matchPct = movie.match_percentage || 0;
 
@@ -549,6 +572,52 @@ export default function App() {
             })
           )}
         </div>
+
+        {/* Symmetrical Pagination Controls */}
+        {!loading && totalPages > 1 && (
+          <div className="pagination-wrapper">
+            <div className="pagination-info">
+              Showing <span>{(currentPage - 1) * MOVIES_PER_PAGE + 1}–{Math.min(currentPage * MOVIES_PER_PAGE, sortedMovies.length)}</span> of <span>{sortedMovies.length}</span> recommendations (12 per page)
+            </div>
+            <div className="pagination-bar">
+              <button
+                type="button"
+                className="pagination-btn nav-btn"
+                onClick={() => handlePageChange(currentPage - 1)}
+                disabled={currentPage === 1}
+                aria-label="Previous Page"
+              >
+                <ChevronLeft size={16} />
+                <span>Prev</span>
+              </button>
+              
+              <div className="pagination-numbers">
+                {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
+                  <button
+                    key={pageNum}
+                    type="button"
+                    className={`pagination-number-btn ${currentPage === pageNum ? 'active' : ''}`}
+                    onClick={() => handlePageChange(pageNum)}
+                    aria-label={`Go to page ${pageNum}`}
+                  >
+                    {pageNum}
+                  </button>
+                ))}
+              </div>
+
+              <button
+                type="button"
+                className="pagination-btn nav-btn"
+                onClick={() => handlePageChange(currentPage + 1)}
+                disabled={currentPage === totalPages}
+                aria-label="Next Page"
+              >
+                <span>Next</span>
+                <ChevronRight size={16} />
+              </button>
+            </div>
+          </div>
+        )}
       </main>
 
       {/* Movie Detail Modal Dialog */}

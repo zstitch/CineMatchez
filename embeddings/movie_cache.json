@@ -786,5 +786,1225 @@
     "director": "Shane Black",
     "actors": "Robert Downey Jr., Guy Pearce, Gwyneth Paltrow",
     "imdb_url": "https://www.imdb.com/title/tt1300854"
+  },
+  "Iron Soldier (2010)": {
+    "title": "Iron Soldier",
+    "year": "2010",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk1MjE5NjM5Ml5BMl5BanBnXkFtZTgwMzI2NDc2OTE@._V1_SX300.jpg",
+    "plot": "A robot created by the military falls into the hands of a group of mercenaries. It's up to the son of the man who created the robot to stop the mercenaries before they sell the robot to a foreign power.",
+    "imdb_rating": "1.5",
+    "runtime": "75 min",
+    "director": "Brett Kelly",
+    "actors": "Derick Fage, Joe Estevez, Brianna Barnes",
+    "imdb_url": "https://www.imdb.com/title/tt1665744"
+  },
+  "Iron Man 2 (2010)": {
+    "title": "Iron Man 2",
+    "year": "2010",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWYyOGQzOGYtMGQ1My00ZWYxLTgzZjktZWYzN2IwYjkxYzM0XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "plot": "With the world now aware of his identity as Iron Man, Tony Stark must contend with both his declining health and a vengeful madman with ties to his father's legacy.",
+    "imdb_rating": "6.9",
+    "runtime": "124 min",
+    "director": "Jon Favreau",
+    "actors": "Robert Downey Jr., Mickey Rourke, Gwyneth Paltrow",
+    "imdb_url": "https://www.imdb.com/title/tt1228705"
+  },
+  "Invincible Iron Man, The (2007)": {
+    "title": "The Invincible Iron Man",
+    "year": "2007",
+    "genres": [
+      "Animation"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGRmZDg1YjMtMDA5YS00OTFjLTgyMjQtNDgzNTIyNzAwZDg0L2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_SX300.jpg",
+    "plot": "When a cocky industrialist's efforts to raise an ancient Chinese temple leads him to be seriously wounded and captured by enemy forces, he must use his ideas for a revolutionary power armor in order to fight back as a superhero.",
+    "imdb_rating": "5.9",
+    "runtime": "83 min",
+    "director": "Patrick Archibald, Jay Oliva, Frank Paur",
+    "actors": "Marc Worden, Gwendoline Yeo, Fred Tatasciore, Rodney Saulsberry",
+    "imdb_url": "https://www.imdb.com/title/tt0903135"
+  },
+  "Iron Will (1994)": {
+    "title": "Iron Will",
+    "year": "1994",
+    "genres": [
+      "Adventure"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGZjODE1ZTgtYmQ2ZS00ZjY2LWFjY2QtNDIzY2NhMWMwZjI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "plot": "A brave young man is thrust into adulthood as he and his courageous team of sled dogs embark on a grueling and treacherous cross-country marathon.",
+    "imdb_rating": "6.6",
+    "runtime": "108 min",
+    "director": "Charles Haid",
+    "actors": "Mackenzie Astin, Kevin Spacey, David Ogden Stiers",
+    "imdb_url": "https://www.imdb.com/title/tt0110157"
+  },
+  "Black Hole, The (1979)": {
+    "title": "The Black Hole",
+    "year": "1979",
+    "genres": [
+      "Children",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWNiMDIxZTItOTBmMy00MTM3LWFjZmItZjk1MGJhMzQ5MDkzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A research vessel finds a missing ship, commanded by a mysterious scientist, on the edge of a black hole.",
+    "imdb_rating": "5.9",
+    "runtime": "98 min",
+    "director": "Gary Nelson",
+    "actors": "Maximilian Schell, Anthony Perkins, Robert Forster",
+    "imdb_url": "https://www.imdb.com/title/tt0078869"
+  },
+  "Time Traveler's Wife, The (2009)": {
+    "title": "The Time Traveler's Wife",
+    "year": "2009",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGU4M2JjNmEtYTVkOS00ZWY5LTllODQtNWExN2U1NzQwZGEwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Henry DeTamble, a librarian, possesses a unique gene that lets him involuntarily travel through time. His wife, Claire Abshire, finds it difficult to cope with it.",
+    "imdb_rating": "7.1",
+    "runtime": "107 min",
+    "director": "Robert Schwentke",
+    "actors": "Eric Bana, Rachel McAdams, Ron Livingston",
+    "imdb_url": "https://www.imdb.com/title/tt0452694"
+  },
+  "Morons From Outer Space (1985)": {
+    "title": "Morons From Outer Space",
+    "year": "1985",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTI0ZDE3OWEtY2YxNi00ODU2LTg4YjUtODA3NTE2ZTNlMjY0XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "plot": "A trio of moronic aliens crash-land on Earth and become celebrities, while a fourth alien, who arrives separately, finds himself ignored.",
+    "imdb_rating": "4.5",
+    "runtime": "90 min",
+    "director": "Mike Hodges",
+    "actors": "Mel Smith, Griff Rhys Jones, Joanne Pearce",
+    "imdb_url": "https://www.imdb.com/title/tt0089622"
+  },
+  "Stargate: Continuum (2008)": {
+    "title": "Stargate: Continuum",
+    "year": "2008",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTU3NmIwNGYtMzJmMS00MDM5LWEwMjMtYzE1MmVkYTU2MzcwXkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_SX300.jpg",
+    "plot": "Ba'al travels back in time and prevents the Stargate program from being started. SG-1 must somehow restore history.",
+    "imdb_rating": "7.5",
+    "runtime": "98 min",
+    "director": "Martin Wood",
+    "actors": "Ben Browder, Amanda Tapping, Christopher Judge, Michael Shanks",
+    "imdb_url": "https://www.imdb.com/title/tt0929629"
+  },
+  "20 Feet from Stardom (Twenty Feet from Stardom) (2013)": {
+    "title": "20 Feet from Stardom (Twenty Feet from Stardom)",
+    "year": "2013",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Batman Forever (1995)": {
+    "title": "Batman Forever",
+    "year": "1995",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Crime"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNjJhZWItMTZkNS00NDc4LTllNjUtYTg3NjczMzA5ZTViXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "plot": "Batman must battle former district attorney Harvey Dent, who is now Two-Face and Edward Nygma, The Riddler with help from an amorous psychologist and a young circus acrobat who becomes his sidekick, Robin.",
+    "imdb_rating": "5.5",
+    "runtime": "121 min",
+    "director": "Joel Schumacher",
+    "actors": "Val Kilmer, Tommy Lee Jones, Jim Carrey",
+    "imdb_url": "https://www.imdb.com/title/tt0112462"
+  },
+  "Journey to the Center of the Earth (2008)": {
+    "title": "Journey to the Center of the Earth",
+    "year": "2008",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTMyMGQ4MWYtZmMyYi00M2JhLWFhZmQtNWM5MTVjYjk1MTYxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "On a quest to find out what happened to his missing brother, a scientist, his nephew and their mountain guide discover a fantastic and dangerous lost world in the center of the earth.",
+    "imdb_rating": "5.8",
+    "runtime": "93 min",
+    "director": "Eric Brevig",
+    "actors": "Brendan Fraser, Josh Hutcherson, Aníta Briem",
+    "imdb_url": "https://www.imdb.com/title/tt0373051"
+  },
+  "Mission to Mars (2000)": {
+    "title": "Mission to Mars",
+    "year": "2000",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGI4Y2ZiZTUtYjQzNy00YzJmLWE5NjYtYjdmNWE4ZTlkNDA0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "plot": "When the first manned mission to Mars meets with a catastrophic and mysterious disaster after reporting an unidentified structure, a rescue mission is launched to investigate the tragedy and bring back any survivors.",
+    "imdb_rating": "5.7",
+    "runtime": "114 min",
+    "director": "Brian De Palma",
+    "actors": "Tim Robbins, Gary Sinise, Don Cheadle",
+    "imdb_url": "https://www.imdb.com/title/tt0183523"
+  },
+  "Journey to the Center of the Earth (1959)": {
+    "title": "Journey to the Center of the Earth",
+    "year": "1959",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjU0YWI0NDctZDY2ZC00MWI2LWE1ZWQtNjhjYWZhMjc2NzU5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "An Edinburgh professor and assorted colleagues follow an explorer's trail down an extinct Icelandic volcano to the earth's center.",
+    "imdb_rating": "7.0",
+    "runtime": "129 min",
+    "director": "Henry Levin",
+    "actors": "James Mason, Pat Boone, Arlene Dahl",
+    "imdb_url": "https://www.imdb.com/title/tt0052948"
+  },
+  "Lost in Space (1998)": {
+    "title": "Lost in Space",
+    "year": "1998",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzViNDBjNDMtMmYxOS00ZDcyLTk4NGQtZGQwMmIyODc2NGZmXkEyXkFqcGc@._V1_QL75_UX380_CR0,5,380,562_.jpg",
+    "plot": "The Robinson family was going into space to fight for a chance for humanity. Now they are fighting to live long enough to find a way home.",
+    "imdb_rating": "5.3",
+    "runtime": "130 min",
+    "director": "Stephen Hopkins",
+    "actors": "Gary Oldman, William Hurt, Matt LeBlanc",
+    "imdb_url": "https://www.imdb.com/title/tt0120738"
+  },
+  "Star Trek Beyond (2016)": {
+    "title": "Star Trek Beyond",
+    "year": "2016",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2FhNDI1YTYtNWI0OC00ZjYxLWJlYWEtN2ZiZjRmZDY1MWJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "The crew of the USS Enterprise explores the furthest reaches of uncharted space, where they encounter a new ruthless enemy, who puts them, and everything the Federation stands for, to the test.",
+    "imdb_rating": "7.0",
+    "runtime": "122 min",
+    "director": "Justin Lin",
+    "actors": "Chris Pine, Zachary Quinto, Karl Urban",
+    "imdb_url": "https://www.imdb.com/title/tt2660888"
+  },
+  "My Science Project (1985)": {
+    "title": "My Science Project",
+    "year": "1985",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzBkNjljZjctYjM3OS00NjA5LWE0NDYtNmZiZDY2NDhmNTgzXkEyXkFqcGc@._V1_QL75_UX380_CR0,6,380,562_.jpg",
+    "plot": "A high school student and his friend find a strange, orb-like piece of equipment to use as a science project, but must stop it when it begins to threaten mankind.",
+    "imdb_rating": "5.9",
+    "runtime": "94 min",
+    "director": "Jonathan R. Betuel",
+    "actors": "John Stockwell, Danielle von Zerneck, Fisher Stevens",
+    "imdb_url": "https://www.imdb.com/title/tt0089652"
+  },
+  "Star Trek III: The Search for Spock (1984)": {
+    "title": "Star Trek III: The Search for Spock",
+    "year": "1984",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzNkOTZjMTMtOWYzZS00Yjg2LTgyMzQtMmNjODdkYzM0ZjhmXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "Admiral Kirk and his bridge crew risk their careers stealing the decommissioned U.S.S. Enterprise to return to the restricted Genesis Planet to recover Spock's body.",
+    "imdb_rating": "6.7",
+    "runtime": "105 min",
+    "director": "Leonard Nimoy",
+    "actors": "William Shatner, Leonard Nimoy, DeForest Kelley",
+    "imdb_url": "https://www.imdb.com/title/tt0088170"
+  },
+  "Cargo (2009)": {
+    "title": "Cargo",
+    "year": "2009",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDJjOWQzZTQtZjI0ZS00ZTAwLWIwZTYtMThiMjk4OGVhNmRkXkEyXkFqcGdeQXVyNTA1NDY3NzY@._V1_SX300.jpg",
+    "plot": "Back in Canada after an exile of over 20 years in Africa, Norbert a one time hood and revolutionist now turned humanitarian wishes only to return to Africa. Stuck amidst the red tape bureaucrats of Canadian immigration, he hopes t...",
+    "imdb_rating": "5.6",
+    "runtime": "89 min",
+    "director": "Roger Cantin",
+    "actors": "Pierre Lebeau, Julien Adam, Louise Richer",
+    "imdb_url": "https://www.imdb.com/title/tt1496018"
+  },
+  "Battlestar Galactica: The Plan (2009)": {
+    "title": "Battlestar Galactica: The Plan",
+    "year": "2009",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTVlOWJhOTItNjliYy00Nzc0LTgxYjAtYTAzMDNmMzBjNzExXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "plot": "When the initial Cylon attack against the Twelve Colonies fails to achieve complete extermination of human life as planned, twin Number Ones (Cavils) embedded on Galactica and Caprica must improvise to destroy the human survivors.",
+    "imdb_rating": "7.1",
+    "runtime": "112 min",
+    "director": "Edward James Olmos",
+    "actors": "Edward James Olmos, Dean Stockwell, Michael Trucco, Grace Park",
+    "imdb_url": "https://www.imdb.com/title/tt1286130"
+  },
+  "Valerian and the City of a Thousand Planets (2017)": {
+    "title": "Valerian and the City of a Thousand Planets",
+    "year": "2017",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkxMDAxNDUyNV5BMl5BanBnXkFtZTgwOTc3MzcxMjI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A dark force threatens Alpha, a vast metropolis and home to species from a thousand planets. Special operatives Valerian and Laureline must race to identify the marauding menace and safeguard not just Alpha, but the future of the ...",
+    "imdb_rating": "6.4",
+    "runtime": "136 min",
+    "director": "Luc Besson",
+    "actors": "Dane DeHaan, Cara Delevingne, Clive Owen",
+    "imdb_url": "https://www.imdb.com/title/tt2239822"
+  },
+  "Rocketeer, The (1991)": {
+    "title": "The Rocketeer",
+    "year": "1991",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmQyMzk5NTAtMmIzNy00MDVjLWExNWQtOWFmZmU0NGVmODEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A young pilot stumbles onto a prototype jetpack that allows him to become a high-flying masked hero.",
+    "imdb_rating": "6.6",
+    "runtime": "108 min",
+    "director": "Joe Johnston",
+    "actors": "Billy Campbell, Jennifer Connelly, Alan Arkin",
+    "imdb_url": "https://www.imdb.com/title/tt0102803"
+  },
+  "Doctor Who: Voyage Of The Damned (2007)": {
+    "title": "Doctor Who: Voyage Of The Damned",
+    "year": "2007",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "People That Time Forgot, The (1977)": {
+    "title": "The People That Time Forgot",
+    "year": "1977",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQyMjMxODYxM15BMl5BanBnXkFtZTcwMTUxMTM4NA@@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "plot": "In 1919, a British expedition in the Antarctica region is searching for a lost American explorer and finds a hidden prehistoric world instead.",
+    "imdb_rating": "5.4",
+    "runtime": "91 min",
+    "director": "Kevin Connor",
+    "actors": "Patrick Wayne, Doug McClure, Sarah Douglas",
+    "imdb_url": "https://www.imdb.com/title/tt0076535"
+  },
+  "Star Trek V: The Final Frontier (1989)": {
+    "title": "Star Trek V: The Final Frontier",
+    "year": "1989",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWEzYmU4ZDYtNWMwMi00YWRmLTg3NDQtMWFhYTI3YWQ2OTQ3XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "plot": "Captain Kirk and his crew must deal with Mr. Spock's long-missing half-brother who hijacks the Enterprise for an obsessive search for God at the center of the galaxy.",
+    "imdb_rating": "5.5",
+    "runtime": "107 min",
+    "director": "William Shatner",
+    "actors": "William Shatner, Leonard Nimoy, DeForest Kelley",
+    "imdb_url": "https://www.imdb.com/title/tt0098382"
+  },
+  "Star Trek VI: The Undiscovered Country (1991)": {
+    "title": "Star Trek VI: The Undiscovered Country",
+    "year": "1991",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDgzYjM5MWQtYTkzNy00OWZlLWEzMDctYjA5MDUyNmJhZjM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "plot": "On the eve of retirement, Kirk and McCoy are charged with assassinating the Klingon High Chancellor and imprisoned. The Enterprise crew must help them escape to thwart a conspiracy aimed at sabotaging the last best hope for peace.",
+    "imdb_rating": "7.3",
+    "runtime": "110 min",
+    "director": "Nicholas Meyer",
+    "actors": "William Shatner, Leonard Nimoy, DeForest Kelley",
+    "imdb_url": "https://www.imdb.com/title/tt0102975"
+  },
+  "Space Buddies (2009)": {
+    "title": "Space Buddies",
+    "year": "2009",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTMyMDYyODI2NF5BMl5BanBnXkFtZTcwMjg3OTQyMg@@._V1_SX300.jpg",
+    "plot": "Disney's pups are back and take one small step for dog and one giant leap for dogkind.",
+    "imdb_rating": "4.3",
+    "runtime": "84 min",
+    "director": "Robert Vince",
+    "actors": "F.T. Anderson, Diedrich Bader, Field Cate, Kendall Cross",
+    "imdb_url": "https://www.imdb.com/title/tt1164647"
+  },
+  "Astronaut Farmer, The (2007)": {
+    "title": "The Astronaut Farmer",
+    "year": "2007",
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmIxMjdkZDQtZGNhYy00NjBhLTk5YTQtODNjNzA1ZDEwZDZiXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "plot": "A NASA astronaut, forced to retire years earlier so he could save his family farm, has never given up his dream of space travel and looks to build his own rocket, despite the government's threats to stop him.",
+    "imdb_rating": "6.3",
+    "runtime": "104 min",
+    "director": "Michael Polish",
+    "actors": "Billy Bob Thornton, Virginia Madsen, Bruce Dern",
+    "imdb_url": "https://www.imdb.com/title/tt0469263"
+  },
+  "It Came from Outer Space (1953)": {
+    "title": "It Came from Outer Space",
+    "year": "1953",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmYyZWQ1ZWUtMTMyOS00MDJhLThkYjMtMjY1ZTg4MjE0ZjUwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A spaceship from another world crashes in the Arizona desert and only an amateur stargazer and a schoolteacher suspect alien influence when the local townsfolk begin to act strangely.",
+    "imdb_rating": "6.5",
+    "runtime": "81 min",
+    "director": "Jack Arnold",
+    "actors": "Richard Carlson, Barbara Rush, Charles Drake",
+    "imdb_url": "https://www.imdb.com/title/tt0045920"
+  },
+  "Earth vs. the Flying Saucers (1956)": {
+    "title": "Earth vs. the Flying Saucers",
+    "year": "1956",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUzOTQ2NzEyN15BMl5BanBnXkFtZTgwOTQyMjkyMjE@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "Extraterrestrials traveling in high-tech flying saucers contact a scientist as part of a plan to enslave the inhabitants of Earth.",
+    "imdb_rating": "6.3",
+    "runtime": "83 min",
+    "director": "Fred F. Sears",
+    "actors": "Hugh Marlowe, Joan Taylor, Donald Curtis",
+    "imdb_url": "https://www.imdb.com/title/tt0049169"
+  },
+  "Arrival (2016)": {
+    "title": "Arrival",
+    "year": "2016",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "plot": "Linguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi...",
+    "imdb_rating": "7.9",
+    "runtime": "116 min",
+    "director": "Denis Villeneuve",
+    "actors": "Amy Adams, Jeremy Renner, Forest Whitaker",
+    "imdb_url": "https://www.imdb.com/title/tt2543164"
+  },
+  "Maps to the Stars (2014)": {
+    "title": "Maps to the Stars",
+    "year": "2014",
+    "genres": [
+      "Drama"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Angry Red Planet, The (1959)": {
+    "title": "The Angry Red Planet",
+    "year": "1959",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzk3OWYxYTEtMjRjYi00ODRhLWFmM2YtNGFlODdhOTEzODA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "plot": "Two survivors from a Mars mission return to Earth.",
+    "imdb_rating": "5.3",
+    "runtime": "83 min",
+    "director": "Ib Melchior",
+    "actors": "Gerald Mohr, Nora Hayden, Les Tremayne",
+    "imdb_url": "https://www.imdb.com/title/tt0052564"
+  },
+  "Andromeda Strain, The (1971)": {
+    "title": "The Andromeda Strain",
+    "year": "1971",
+    "genres": [
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BODg3NDViNDYtNzYxMC00ZWI3LWE5ZWMtMDFlNzFlODBmNDA5XkEyXkFqcGc@._V1_QL75_UX380_CR0,6,380,562_.jpg",
+    "plot": "Top scientists work feverishly in a secret, state-of-the-art laboratory to discover what killed the citizens of a small town and how the deadly contagion can be stopped.",
+    "imdb_rating": "7.2",
+    "runtime": "131 min",
+    "director": "Robert Wise",
+    "actors": "James Olson, Arthur Hill, David Wayne",
+    "imdb_url": "https://www.imdb.com/title/tt0066769"
+  },
+  "E.T. the Extra-Terrestrial (1982)": {
+    "title": "E.T. the Extra-Terrestrial",
+    "year": "1982",
+    "genres": [
+      "Children",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTNhNmY0YWMtMTczYi00MTA0LThhMmUtMTIxYzE0Y2QwMzRlXkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+    "plot": "A troubled child summons the courage to help a friendly alien escape from Earth and return to his home planet.",
+    "imdb_rating": "7.9",
+    "runtime": "115 min",
+    "director": "Steven Spielberg",
+    "actors": "Henry Thomas, Drew Barrymore, Peter Coyote",
+    "imdb_url": "https://www.imdb.com/title/tt0083866"
+  },
+  "2001: A Space Odyssey (1968)": {
+    "title": "2001: A Space Odyssey",
+    "year": "1968",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two scientists and one supercomputer is dispatched to Jupiter to find its origins.",
+    "imdb_rating": "8.3",
+    "runtime": "149 min",
+    "director": "Stanley Kubrick",
+    "actors": "Keir Dullea, Gary Lockwood, William Sylvester",
+    "imdb_url": "https://www.imdb.com/title/tt0062622"
+  },
+  "The Blue Planet (2001)": {
+    "title": "The Blue Planet",
+    "year": "2001",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjgyODJmY2YtZTk4Yy00MjBlLWFlM2YtNDIyMDk5YmQxMTllXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "plot": "Explores Earth's oceans, from sunlit shallows to the deep sea, revealing the animals, habitats, and forces that shape life beneath the waves.",
+    "imdb_rating": "9.0",
+    "runtime": "389 min",
+    "director": null,
+    "actors": "David Attenborough, Pierce Brosnan, Peter Scoones",
+    "imdb_url": "https://www.imdb.com/title/tt0296310"
+  },
+  "Innerspace (1987)": {
+    "title": "Innerspace",
+    "year": "1987",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDgxNzhkNjYtZTdkMy00NWYxLThkNWMtYjhlYTkwYWZjN2NlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "plot": "When a test pilot taking part in a secret miniaturization experiment is accidentally injected into a hapless store clerk, the two must work together in order to prevent the technology from falling into the wrong hands.",
+    "imdb_rating": "6.9",
+    "runtime": "120 min",
+    "director": "Joe Dante",
+    "actors": "Dennis Quaid, Martin Short, Meg Ryan",
+    "imdb_url": "https://www.imdb.com/title/tt0093260"
+  },
+  "Zone 39 (1997)": {
+    "title": "Zone 39",
+    "year": "1997",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Blue Planet II (2017)": {
+    "title": "Blue Planet II",
+    "year": "2017",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmUwYThjM2UtNTg1Yy00MzRlLThhMmYtNjlmOWU0ZmQxZDA3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "plot": "David Attenborough journeys through Earth's oceans, revealing extraordinary marine life, hidden habitats, and the changing forces shaping our blue planet.",
+    "imdb_rating": "9.3",
+    "runtime": "364 min",
+    "director": null,
+    "actors": "David Attenborough, Peter Drost, Roger Horrocks",
+    "imdb_url": "https://www.imdb.com/title/tt6769208"
+  },
+  "Spaceballs (1987)": {
+    "title": "Spaceballs",
+    "year": "1987",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWNhNWM3NWQtNTMwNy00NThiLWFkZDYtYzBlZTQyZGU2YzE1XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "A star-pilot for hire and his trusty half-dog sidekick must come to the rescue of a spoiled princess and save Planet Druidia from the clutches of the evil Spaceballs.",
+    "imdb_rating": "7.1",
+    "runtime": "96 min",
+    "director": "Mel Brooks",
+    "actors": "Mel Brooks, John Candy, Rick Moranis",
+    "imdb_url": "https://www.imdb.com/title/tt0094012"
+  },
+  "Planet Earth (2006)": {
+    "title": "Planet Earth",
+    "year": "2006",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2NjNDUzOTgtMDFmNC00ZGQ4LWE5MDctMzczNGVlOGU1N2MyXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "plot": "An epic nature documentary series exploring Earth's most spectacular habitats, revealing the wildlife, landscapes, and natural forces that shape life across the planet.",
+    "imdb_rating": "9.4",
+    "runtime": "538 min",
+    "director": null,
+    "actors": "Sigourney Weaver, David Attenborough, Nikolay Drozdov",
+    "imdb_url": "https://www.imdb.com/title/tt0795176"
+  },
+  "2010: The Year We Make Contact (1984)": {
+    "title": "2010: The Year We Make Contact",
+    "year": "1984",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzA0ZDkyZTktYjllNS00ZDQ1LTk5MjAtNDAxZTYxY2ZiMDdkXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "plot": "A joint USA-Soviet expedition is sent to Jupiter to learn exactly what happened to the \"Discovery\" and its H.A.L. 9000 computer.",
+    "imdb_rating": "6.7",
+    "runtime": "116 min",
+    "director": "Peter Hyams",
+    "actors": "Roy Scheider, John Lithgow, Helen Mirren",
+    "imdb_url": "https://www.imdb.com/title/tt0086837"
+  },
+  "Battle Beyond the Stars (1980)": {
+    "title": "Battle Beyond the Stars",
+    "year": "1980",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmRlM2JhMmItOGM5OC00MzkwLWFjYmYtZWVkNWZiY2ZkODRiXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "plot": "A farm boy recruits a band of outlaws to save the planet Akir from dark forces that threaten to wipe them out from the face of the universe. A battle stretching beyond the stars begins here.",
+    "imdb_rating": "5.5",
+    "runtime": "102 min",
+    "director": "Jimmy T. Murakami, Roger Corman",
+    "actors": "George Peppard, Robert Vaughn, Richard Thomas",
+    "imdb_url": "https://www.imdb.com/title/tt0080421"
+  },
+  "Gravity (2013)": {
+    "title": "Gravity",
+    "year": "2013",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjE5MzYwMzYxMF5BMl5BanBnXkFtZTcwOTk4MTk0OQ@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "plot": "Two astronauts must survive in space after their shuttle is hit by debris during a spacewalk.",
+    "imdb_rating": "7.7",
+    "runtime": "91 min",
+    "director": "Alfonso Cuarón",
+    "actors": "Sandra Bullock, George Clooney, Ed Harris",
+    "imdb_url": "https://www.imdb.com/title/tt1454468"
+  },
+  "Aeon Flux (2005)": {
+    "title": "Aeon Flux",
+    "year": "2005",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc2Mzg0NjA2N15BMl5BanBnXkFtZTcwOTc5NjQzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Æon Flux is a mysterious assassin working for the Monicans, a group of rebels trying to overthrow the government. When she is sent on a mission to kill the Chairman, a whole new mystery is found.",
+    "imdb_rating": "5.4",
+    "runtime": "93 min",
+    "director": "Karyn Kusama",
+    "actors": "Charlize Theron, Frances McDormand, Sophie Okonedo",
+    "imdb_url": "https://www.imdb.com/title/tt0402022"
+  },
+  "Brother from Another Planet, The (1984)": {
+    "title": "The Brother from Another Planet",
+    "year": "1984",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjJkZDczMzMtM2JjMS00YjM3LWE5NjUtZTlkMTY3MDU4ZDZhXkEyXkFqcGc@._V1_SX300.jpg",
+    "plot": "A mute alien with the appearance of a black human is chased by outer-space bounty hunters through the streets of Harlem.",
+    "imdb_rating": "6.7",
+    "runtime": "108 min",
+    "director": "Craig Laurence Rice, John Sayles",
+    "actors": "Joe Morton, Daryl Edwards, Rosanna Carter",
+    "imdb_url": "https://www.imdb.com/title/tt0087004"
+  },
+  "Another Earth (2011)": {
+    "title": "Another Earth",
+    "year": "2011",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTAzNTIzMjkxNjJeQTJeQWpwZ15BbWU3MDEwNDQ2OTU@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Tragedy connects a young woman and a shattered music professor as an exact replica of Earth is discovered.",
+    "imdb_rating": "6.9",
+    "runtime": "92 min",
+    "director": "Mike Cahill",
+    "actors": "Brit Marling, William Mapother, Matthew-Lee Erlbach",
+    "imdb_url": "https://www.imdb.com/title/tt1549572"
+  },
+  "Planet Earth II (2016)": {
+    "title": "Planet Earth II",
+    "year": "2016",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzY4NDBkMWYtYzdkYy00YzBjLWJmODctMWM4YjYzZTdjNWE5XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "plot": "David Attenborough presents a spectacular journey through Earth's habitats, revealing how animals adapt and survive on islands, mountains, jungles, deserts, grasslands and cities.",
+    "imdb_rating": "9.4",
+    "runtime": "298 min",
+    "director": null,
+    "actors": "David Attenborough, Chadden Hunter, Gordon Buchanan",
+    "imdb_url": "https://www.imdb.com/title/tt5491994"
+  },
+  "Cat from Outer Space, The (1978)": {
+    "title": "The Cat from Outer Space",
+    "year": "1978",
+    "genres": [
+      "Children",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTk5MjEyODgtMTBjYi00MGI5LTliNjUtZTkzMTBjYmE3ZGEwXkEyXkFqcGc@._V1_SX300.jpg",
+    "plot": "Three scientists help an Alien feline, stranded on Earth, to repair its damaged spacecraft in order to return home but their efforts are hampered by inept army officials and foreign spies.",
+    "imdb_rating": "6.0",
+    "runtime": "104 min",
+    "director": "Norman Tokar",
+    "actors": "Ken Berry, Sandy Duncan, Harry Morgan",
+    "imdb_url": "https://www.imdb.com/title/tt0077305"
+  },
+  "Deepwater Horizon (2016)": {
+    "title": "Deepwater Horizon",
+    "year": "2016",
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTEzNDU0OTgxM15BMl5BanBnXkFtZTgwNjA0ODM2OTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A dramatization of the disaster in April 2010, when the offshore drilling rig called the Deepwater Horizon exploded, resulting in the worst oil spill in history.",
+    "imdb_rating": "7.1",
+    "runtime": "107 min",
+    "director": "Peter Berg",
+    "actors": "Mark Wahlberg, Kurt Russell, Douglas M. Griffin",
+    "imdb_url": "https://www.imdb.com/title/tt1860357"
+  },
+  "Deep End, The (2001)": {
+    "title": "The Deep End",
+    "year": "2001",
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGFiOWUyM2ItZTcyNy00M2U0LThmYzAtMzMyYWU0MmVlNmZiXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "plot": "A woman spirals out of control while trying to keep her son from being found culpable in a murder investigation.",
+    "imdb_rating": "6.5",
+    "runtime": "101 min",
+    "director": "Scott McGehee, David Siegel",
+    "actors": "Tilda Swinton, Goran Visnjic, Jonathan Tucker",
+    "imdb_url": "https://www.imdb.com/title/tt0250323"
+  },
+  "Deep End of the Ocean, The (1999)": {
+    "title": "The Deep End of the Ocean",
+    "year": "1999",
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjVkN2UzMmMtYjNiOC00YjA5LWI3MjAtZDZkYjI0OTJmNjNiXkEyXkFqcGc@._V1_SX300.jpg",
+    "plot": "A family's reaction when Ben, the youngest son, is kidnapped and then found nine years later living in the same town where his family had just moved.",
+    "imdb_rating": "6.3",
+    "runtime": "106 min",
+    "director": "Ulu Grosbard",
+    "actors": "Michelle Pfeiffer, Treat Williams, Whoopi Goldberg",
+    "imdb_url": "https://www.imdb.com/title/tt0120646"
+  },
+  "Edge of Tomorrow (2014)": {
+    "title": "Edge of Tomorrow",
+    "year": "2014",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc5OTk4MTM3M15BMl5BanBnXkFtZTgwODcxNjg3MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A man fighting in a war against aliens must relive the same day every time he dies until he can find a way to stop their power source with the help of an elite soldier.",
+    "imdb_rating": "7.9",
+    "runtime": "113 min",
+    "director": "Doug Liman",
+    "actors": "Tom Cruise, Emily Blunt, Bill Paxton",
+    "imdb_url": "https://www.imdb.com/title/tt1631867"
+  },
+  "Time After Time (1979)": {
+    "title": "Time After Time",
+    "year": "1979",
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjZiYWI0Y2EtMzUyMS00ZDQ1LTkyOTAtNjJiZTU2ZmNlNzUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "H.G. Wells pursues Jack the Ripper to the 20th Century when the serial murderer uses the future writer's time machine to escape his time period.",
+    "imdb_rating": "7.0",
+    "runtime": "112 min",
+    "director": "Nicholas Meyer",
+    "actors": "Malcolm McDowell, Mary Steenburgen, David Warner",
+    "imdb_url": "https://www.imdb.com/title/tt0080025"
+  },
+  "Cruise, The (1998)": {
+    "title": "The Cruise",
+    "year": "1998",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQzYjlkZjUtYWI4Yy00YmM4LWFjMzYtZDM4YWNlMjQzYjgxXkEyXkFqcGc@._V1_SX300.jpg",
+    "plot": "Timothy \"Speed\" Levitch, an eccentric New York City tour bus guide, takes tourists around the island of Manhattan and shares an archive of beautifully distorted information about the city.",
+    "imdb_rating": "7.6",
+    "runtime": "76 min",
+    "director": "Bennett Miller",
+    "actors": "Timothy 'Speed' Levitch",
+    "imdb_url": "https://www.imdb.com/title/tt0150230"
+  },
+  "11th Hour, The (2007)": {
+    "title": "The 11th Hour",
+    "year": "2007",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc3MjE1NDc1MV5BMl5BanBnXkFtZTcwMzU0MDE1MQ@@._V1_SX300.jpg",
+    "plot": "A look at the state of the global environment including visionary and practical solutions for restoring the planet's ecosystems.",
+    "imdb_rating": "7.2",
+    "runtime": "95 min",
+    "director": "Leila Conners, Nadia Conners",
+    "actors": "Leonardo DiCaprio, Kenny Ausubel, Thom Hartmann",
+    "imdb_url": "https://www.imdb.com/title/tt0492931"
+  },
+  "Long Night's Journey Into Day (2000)": {
+    "title": "Long Night's Journey Into Day",
+    "year": "2000",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI4MTIzMTc4M15BMl5BanBnXkFtZTgwMjA0OTk1MDE@._V1_SX300.jpg",
+    "plot": "This documentary tells four stories of Apartheid in South Africa, as seen through the eyes of the Truth and Reconciliation commission. White soldiers who have killed ANC activists, black activists who have killed whites in politic...",
+    "imdb_rating": "7.6",
+    "runtime": "94 min",
+    "director": "Deborah Hoffmann, Frances Reid",
+    "actors": "Mary Burton, Pumla Gobodo-Madikizela, Mongezi Manqina",
+    "imdb_url": "https://www.imdb.com/title/tt0236447"
+  },
+  "Dark Days (2000)": {
+    "title": "Dark Days",
+    "year": "2000",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Timecop (1994)": {
+    "title": "Timecop",
+    "year": "1994",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDdkOWRjYzktYTA3Ny00YWFkLWFkYTItNTE5ZDk2MDQxMjI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "plot": "A time-travel enforcement agent hunts a corrupt senator manipulating history for political power while grieving the violent death of his wife, a loss that keeps dragging him backward emotionally and literally.",
+    "imdb_rating": "6.0",
+    "runtime": "99 min",
+    "director": "Peter Hyams",
+    "actors": "Jean-Claude Van Damme, Mia Sara, Ron Silver",
+    "imdb_url": "https://www.imdb.com/title/tt0111438"
+  },
+  "HyperNormalisation (2016)": {
+    "title": "HyperNormalisation",
+    "year": "2016",
+    "genres": [
+      "Documentary"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzFlMjZlNTUtMWIwZi00NGY3LTljMTctZDk3MDIwZGVhMmQ5XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "plot": "Adam Curtis explains how, at a time of confusing and inexplicable world events, politicians and the people they represent have retreated in to a damaging over-simplified version of what is happening.",
+    "imdb_rating": "8.2",
+    "runtime": "166 min",
+    "director": "Adam Curtis",
+    "actors": "Adam Curtis, Donald Trump, Vladimir Putin",
+    "imdb_url": "https://www.imdb.com/title/tt6156350"
+  },
+  "Prometheus (2012)": {
+    "title": "Prometheus",
+    "year": "2012",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY3NzIyNTA2NV5BMl5BanBnXkFtZTcwNzE2NjI4Nw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Following clues to the origin of mankind, a team finds a structure on a distant moon, but they soon realize they are not alone.",
+    "imdb_rating": "7.0",
+    "runtime": "124 min",
+    "director": "Ridley Scott",
+    "actors": "Noomi Rapace, Logan Marshall-Green, Michael Fassbender",
+    "imdb_url": "https://www.imdb.com/title/tt1446714"
+  },
+  "Guyver: Dark Hero (1994)": {
+    "title": "Guyver: Dark Hero",
+    "year": "1994",
+    "genres": [
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGVlMWVmNTctZTMxYy00YmNhLWJiNDctMDhmMTE5MTBjOWE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "plot": "Sean Barker, unwilling host to an alien bio-armor known as the Guyver, must fight the Kronos Corporation again before they discover the secrets of the Guyver's origin.",
+    "imdb_rating": "5.8",
+    "runtime": "127 min",
+    "director": "Steve Wang",
+    "actors": "David Hayter, Kathy Christopherson, Bruno Patrick",
+    "imdb_url": "https://www.imdb.com/title/tt0109965"
+  },
+  "Time Machine, The (2002)": {
+    "title": "The Time Machine",
+    "year": "2002",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjRiMTdjNmEtOGJjNy00ZjA1LTlkNzktNzc0NzMxNTY0OGE5XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "plot": "Hoping to alter the events of the past, a 19th century inventor instead travels 800,000 years into the future, where he finds humankind divided into two warring races.",
+    "imdb_rating": "6.0",
+    "runtime": "96 min",
+    "director": "Simon Wells",
+    "actors": "Guy Pearce, Yancey Arias, Mark Addy",
+    "imdb_url": "https://www.imdb.com/title/tt0268695"
+  },
+  "Batman Begins (2005)": {
+    "title": "Batman Begins",
+    "year": "2005",
+    "genres": [
+      "Action",
+      "Crime",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "After witnessing his parents' death, billionaire Bruce Wayne learns the art of fighting to confront injustice. When he returns to Gotham as Batman, he must stop a secret society that intends to destroy the city.",
+    "imdb_rating": "8.2",
+    "runtime": "140 min",
+    "director": "Christopher Nolan",
+    "actors": "Christian Bale, Michael Caine, Ken Watanabe",
+    "imdb_url": "https://www.imdb.com/title/tt0372784"
+  },
+  "Batman Beyond: Return of the Joker (2000)": {
+    "title": "Batman Beyond: Return of the Joker",
+    "year": "2000",
+    "genres": [
+      "Action",
+      "Animation",
+      "Crime",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmRmODEwNzctYzU1MS00ZDQ1LWI2NWMtZWFkNTQwNDg1ZDFiXkEyXkFqcGdeQXVyNTI4MjkwNjA@._V1_SX300.jpg",
+    "plot": "The Joker is back with a vengeance, and Gotham's newest Dark Knight needs answers as he stands alone to face Gotham's most infamous Clown Prince of Crime.",
+    "imdb_rating": "7.8",
+    "runtime": "76 min",
+    "director": "Curt Geda",
+    "actors": "Will Friedle, Kevin Conroy, Mark Hamill, Angie Harmon",
+    "imdb_url": "https://www.imdb.com/title/tt0233298"
+  },
+  "Batman v Superman: Dawn of Justice (2016)": {
+    "title": "Batman v Superman: Dawn of Justice",
+    "year": "2016",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTJkYjdmYjYtOGMyNC00ZGU1LThkY2ItYTc1OTVlMmE2YWY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Batman is manipulated by Lex Luthor to fear Superman. Superman´s existence is meanwhile dividing the world and he is framed for murder during an international crisis. The heroes clash and force the neutral Wonder Woman to reemerge.",
+    "imdb_rating": "6.4",
+    "runtime": "151 min",
+    "director": "Zack Snyder",
+    "actors": "Ben Affleck, Henry Cavill, Amy Adams",
+    "imdb_url": "https://www.imdb.com/title/tt2975590"
+  },
+  "Batman vs. Robin (2015)": {
+    "title": "Batman vs. Robin",
+    "year": "2015",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI0ODY2MDE5Nl5BMl5BanBnXkFtZTgwMTk0NTcyNTE@._V1_SX300.jpg",
+    "plot": "While Damian Wayne struggles to cope with Batman's no-killing rule, he soon starts to believe that his destiny lies within a secret society known as, The Court of Owls.",
+    "imdb_rating": "7.1",
+    "runtime": "80 min",
+    "director": "Jay Oliva",
+    "actors": "Stuart Allan, Troy Baker, Kevin Conroy, Trevor Devall",
+    "imdb_url": "https://www.imdb.com/title/tt4324274"
+  },
+  "LEGO Batman: The Movie - DC Heroes Unite (2013)": {
+    "title": "LEGO Batman: The Movie - DC Heroes Unite",
+    "year": "2013",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Batman: The Dark Knight Returns, Part 1 (2012)": {
+    "title": "Batman: The Dark Knight Returns, Part 1",
+    "year": "2012",
+    "genres": [
+      "Action",
+      "Animation",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzIxMDkxNDM2M15BMl5BanBnXkFtZTcwMDA5ODY1OQ@@._V1_SX300.jpg",
+    "plot": "Batman has not been seen for ten years. A new breed of criminal ravages Gotham City, forcing 55-year-old Bruce Wayne back into the cape and cowl. But, does he still have what it takes to fight crime in a new era?",
+    "imdb_rating": "8.0",
+    "runtime": "76 min",
+    "director": "Jay Oliva",
+    "actors": "Peter Weller, Ariel Winter, David Selby, Wade Williams",
+    "imdb_url": "https://www.imdb.com/title/tt2313197"
+  },
+  "The Lego Batman Movie (2017)": {
+    "title": "The Lego Batman Movie",
+    "year": "2017",
+    "genres": [
+      "Action",
+      "Animation",
+      "Comedy"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcyNTEyOTY0M15BMl5BanBnXkFtZTgwOTAyNzU3MDI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "A cooler-than-ever Bruce Wayne must deal with the usual suspects as they plan to rule Gotham City, while discovering that he has accidentally adopted a teenage orphan who wishes to become his sidekick.",
+    "imdb_rating": "7.3",
+    "runtime": "104 min",
+    "director": "Chris McKay",
+    "actors": "Will Arnett, Michael Cera, Rosario Dawson",
+    "imdb_url": "https://www.imdb.com/title/tt4116284"
+  },
+  "Batman: Mask of the Phantasm (1993)": {
+    "title": "Batman: Mask of the Phantasm",
+    "year": "1993",
+    "genres": [
+      "Animation",
+      "Children"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjYwN2ZmZWYtMTdlNC00ZDQxLWEyNmUtZDI5Yjk5MzQ2N2Y3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Batman is wrongly implicated in a series of murders of mob bosses actually committed by a new vigilante assassin.",
+    "imdb_rating": "7.8",
+    "runtime": "76 min",
+    "director": "Kevin Altieri, Boyd Kirkland, Frank Paur",
+    "actors": "Kevin Conroy, Dana Delany, Hart Bochner",
+    "imdb_url": "https://www.imdb.com/title/tt0106364"
+  },
+  "Batman: Under the Red Hood (2010)": {
+    "title": "Batman: Under the Red Hood",
+    "year": "2010",
+    "genres": [
+      "Action",
+      "Animation"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmY4ZDZjY2UtOWFiYy00MjhjLThmMjctOTQ2NjYxZGRjYmNlL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_SX300.jpg",
+    "plot": "There's a mystery afoot in Gotham City, and Batman must go toe-to-toe with a mysterious vigilante, who goes by the name of Red Hood. Subsequently, old wounds reopen and old, once buried memories come into the light.",
+    "imdb_rating": "8.1",
+    "runtime": "75 min",
+    "director": "Brandon Vietti",
+    "actors": "Bruce Greenwood, Jensen Ackles, John DiMaggio, Neil Patrick Harris",
+    "imdb_url": "https://www.imdb.com/title/tt1569923"
+  },
+  "Batman: The Dark Knight Returns, Part 2 (2013)": {
+    "title": "Batman: The Dark Knight Returns, Part 2",
+    "year": "2013",
+    "genres": [
+      "Action",
+      "Animation"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTEzMmE0ZDYtYWNmYi00ZWM4LWJjOTUtYTE0ZmQyYWM3ZjA0XkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_SX300.jpg",
+    "plot": "The Batman has returned after a 10-year absence. The Gotham authorities want to arrest him. An old foe wants a reunion. The Feds want the Man of Tomorrow to put a stop to him.",
+    "imdb_rating": "8.4",
+    "runtime": "76 min",
+    "director": "Jay Oliva",
+    "actors": "Peter Weller, Ariel Winter, Michael Emerson, David Selby",
+    "imdb_url": "https://www.imdb.com/title/tt2166834"
+  },
+  "Batman & Robin (1997)": {
+    "title": "Batman & Robin",
+    "year": "1997",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Thriller"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzU3ZjE3M2UtM2E4Ni00MDI5LTkyZGUtOTFkMGIyYjNjZGU3XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "plot": "Batman and Robin try to keep their relationship together even as they must stop Mr. Freeze and Poison Ivy from freezing Gotham City.",
+    "imdb_rating": "3.8",
+    "runtime": "125 min",
+    "director": "Joel Schumacher",
+    "actors": "Arnold Schwarzenegger, George Clooney, Chris O&apos;Donnell",
+    "imdb_url": "https://www.imdb.com/title/tt0118688"
+  },
+  "Batman/Superman Movie, The (1998)": {
+    "title": "The Batman/Superman Movie",
+    "year": "1998",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Children",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "poster": null,
+    "plot": null,
+    "imdb_rating": null,
+    "runtime": null,
+    "director": null,
+    "actors": null,
+    "imdb_url": null
+  },
+  "Superhero Movie (2008)": {
+    "title": "Superhero Movie",
+    "year": "2008",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc0Njc1MTU5Nl5BMl5BanBnXkFtZTcwMjA4NDE2MQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "Orphaned high school student Rick Riker is bitten by a radioactive dragonfly, develops super powers (except for the ability to fly), and becomes a hero.",
+    "imdb_rating": "4.8",
+    "runtime": "75 min",
+    "director": "Craig Mazin",
+    "actors": "Drake Bell, Leslie Nielsen, Sara Paxton",
+    "imdb_url": "https://www.imdb.com/title/tt0426592"
+  },
+  "My Name Is Bruce (2007)": {
+    "title": "My Name Is Bruce",
+    "year": "2007",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQxMDg2Nzk2Nl5BMl5BanBnXkFtZTcwNDg4NjI5MQ@@._V1_SX300.jpg",
+    "plot": "Mistaken for his character Ash from the 'Evil Dead' trilogy, Bruce Campbell is forced to fight a real monster in a small Oregon town.",
+    "imdb_rating": "6.1",
+    "runtime": "84 min",
+    "director": "Bruce Campbell",
+    "actors": "Bruce Campbell, Grace Thorsen, Taylor Sharpe",
+    "imdb_url": "https://www.imdb.com/title/tt0489235"
+  },
+  "Bats (1999)": {
+    "title": "Bats",
+    "year": "1999",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2RiZGZkNzYtMTJjMi00ZjI1LWE1YmUtZTYyNmQ1MDRiNzg1XkEyXkFqcGc@._V1_SX300.jpg",
+    "plot": "Genetically mutated bats escape and it's up to a bat expert and the local sheriff to stop them.",
+    "imdb_rating": "4.1",
+    "runtime": "91 min",
+    "director": "Louis Morneau",
+    "actors": "Lou Diamond Phillips, Dina Meyer, Bob Gunton",
+    "imdb_url": "https://www.imdb.com/title/tt0200469"
+  },
+  "Dark Knight, The (2008)": {
+    "title": "The Dark Knight",
+    "year": "2008",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "IMAX"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "plot": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+    "imdb_rating": "9.1",
+    "runtime": "152 min",
+    "director": "Christopher Nolan",
+    "actors": "Christian Bale, Heath Ledger, Aaron Eckhart",
+    "imdb_url": "https://www.imdb.com/title/tt0468569"
+  },
+  "Comic Book Villains (2002)": {
+    "title": "Comic Book Villains",
+    "year": "2002",
+    "genres": [
+      "Comedy"
+    ],
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzQxMzg3Nl5BMl5BanBnXkFtZTcwODEyMzQyMQ@@._V1_SX300.jpg",
+    "plot": "A guy dies after collecting comic books for decades. His mom inherits them and she ain't selling. Owners of 2 comic book stores want the collection. Their scheming gets ever more desperate.",
+    "imdb_rating": "5.6",
+    "runtime": "92 min",
+    "director": "James Robinson",
+    "actors": "Donal Logue, Cary Elwes, Michael Rapaport, Natasha Lyonne",
+    "imdb_url": "https://www.imdb.com/title/tt0287969"
   }
 }
