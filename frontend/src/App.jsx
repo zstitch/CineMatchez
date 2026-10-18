@@ -37,7 +37,7 @@ export default function App() {
   // Settings & Filters
   const [genres, setGenres] = useState(['All']);
   const [selectedGenre, setSelectedGenre] = useState('All');
-  const [topK, setTopK] = useState(6);
+  const topK = 10;
   const [sortBy, setSortBy] = useState('match'); // 'match' | 'rating' | 'year'
   
   // Backend Diagnostics
@@ -71,7 +71,7 @@ export default function App() {
     checkHealth();
     loadGenres();
     // Load initial default recommendations for instant rich view
-    handleRecommend("interstellar deep space and time dilation", 6, 'All');
+    handleRecommend("interstellar deep space and time dilation", 10, 'All');
   }, []);
 
   // Keyboard shortcut: Escape to close modal
@@ -162,60 +162,6 @@ export default function App() {
     if (!movie) return '#';
     const queryStr = `${movie.title} ${movie.year || ''} official trailer`;
     return `https://www.youtube.com/results?search_query=${encodeURIComponent(queryStr)}`;
-  };
-
-  const getStreamingProviders = (title) => {
-    const encoded = encodeURIComponent(title || '');
-    return [
-      {
-        id: 'justwatch',
-        name: 'JustWatch',
-        tag: 'Streaming Guide',
-        color: '#f59e0b',
-        url: `https://www.justwatch.com/us/search?q=${encoded}`,
-        icon: 'JW'
-      },
-      {
-        id: 'netflix',
-        name: 'Netflix',
-        tag: 'Search Catalog',
-        color: '#E50914',
-        url: `https://www.netflix.com/search?q=${encoded}`,
-        icon: 'N'
-      },
-      {
-        id: 'prime',
-        name: 'Prime Video',
-        tag: 'Search Catalog',
-        color: '#00A8E1',
-        url: `https://www.primevideo.com/search/ref=atv_nb_sr?phrase=${encoded}`,
-        icon: 'Prime'
-      },
-      {
-        id: 'appletv',
-        name: 'Apple TV',
-        tag: 'Rent / Buy',
-        color: '#f8fafc',
-        url: `https://tv.apple.com/us/search?term=${encoded}`,
-        icon: ''
-      },
-      {
-        id: 'googleplay',
-        name: 'Google Play',
-        tag: 'Rent / Buy',
-        color: '#4285F4',
-        url: `https://play.google.com/store/search?q=${encoded}&c=movies`,
-        icon: 'Play'
-      },
-      {
-        id: 'youtube',
-        name: 'YouTube',
-        tag: 'Movies / Rent',
-        color: '#ef4444',
-        url: `https://www.youtube.com/results?search_query=${encoded}+movie`,
-        icon: '▶'
-      }
-    ];
   };
 
   const toggleWatchlist = (movie, e) => {
@@ -401,24 +347,6 @@ export default function App() {
                   <option key={g} value={g}>{g === 'All' ? 'All Genres' : g}</option>
                 ))}
               </select>
-            </div>
-
-            <div className="control-group">
-              <span className="control-label">Results Count:</span>
-              <div className="count-pills">
-                {[3, 6, 9, 12].map(count => (
-                  <button
-                    key={count}
-                    className={`count-pill-btn ${topK === count ? 'active' : ''}`}
-                    onClick={() => {
-                      setTopK(count);
-                      if (activeQuery) handleRecommend(activeQuery, count, selectedGenre);
-                    }}
-                  >
-                    {count}
-                  </button>
-                ))}
-              </div>
             </div>
           </div>
 
@@ -709,48 +637,28 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Where to Watch / Streaming Platforms (Symmetrical Hub) */}
-              <div className="streaming-section">
-                <div className="streaming-header">
-                  <div className="streaming-title-wrap">
-                    <Tv size={15} color="#818cf8" />
-                    <span className="streaming-section-title">
-                      Where to Watch
-                    </span>
+              {/* Where to Watch / Live Streaming Availability Guide */}
+              <div className="streaming-section live-guide-card">
+                <div className="streaming-live-content">
+                  <div className="streaming-live-icon">
+                    <Tv size={20} color="#818cf8" />
                   </div>
+                  <div className="streaming-live-text">
+                    <h4>Where to Watch</h4>
+                    <p>Check live streaming, subscription, and rental availability</p>
+                  </div>
+                </div>
+                <div className="streaming-live-actions">
                   <a
                     href={`https://www.justwatch.com/us/search?q=${encodeURIComponent(selectedMovie.title)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="justwatch-check-btn"
-                    title="Check live streaming and rental availability on JustWatch"
+                    className="streaming-live-btn justwatch-btn"
+                    title="Check live streaming availability on JustWatch"
                   >
-                    <span>Check on JustWatch</span>
-                    <ExternalLink size={12} />
+                    <span>JustWatch Live Guide</span>
+                    <ExternalLink size={13} />
                   </a>
-                </div>
-
-                <div className="streaming-grid">
-                  {getStreamingProviders(selectedMovie.title).map(provider => (
-                    <a
-                      key={provider.id}
-                      href={provider.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`provider-card provider-${provider.id}`}
-                      style={{ '--provider-color': provider.color }}
-                      title={`Search "${selectedMovie.title}" on ${provider.name}`}
-                    >
-                      <div className="provider-logo-badge">
-                        <span className="provider-brand-letter">{provider.icon}</span>
-                      </div>
-                      <div className="provider-info">
-                        <span className="provider-name">{provider.name}</span>
-                        <span className="provider-tag">{provider.tag}</span>
-                      </div>
-                      <ExternalLink size={12} className="provider-arrow" />
-                    </a>
-                  ))}
                 </div>
               </div>
 
