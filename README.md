@@ -8,6 +8,7 @@
 
 - **🧠 Semantic Vector Search**: Uses the HuggingFace `sentence-transformers/all-MiniLM-L6-v2` model to encode user queries into 384-dimensional dense vectors.
 - **⚡ Pinecone Cloud Vector DB**: Real-time cosine similarity search over thousands of movie vector embeddings stored in a serverless index.
+- **🔥 Live Trending & Most Watched Charts**: Real-time weekly and monthly global streaming & box office charts with instant 1-click semantic vector matching.
 - **🖼️ Rich Movie Artwork & Metadata**: Fetches high-resolution movie posters, IMDb ratings, runtime, directors, actors, and plot synopses via the OMDb API with persistent caching.
 - **🎭 Genre Filtering & Match Scores**: Filter recommendations by specific genres (Sci-Fi, Action, Comedy, Drama, etc.) and view match percentages (e.g., `92% Match`).
 - **🎨 Ultra-Premium React Cinematic UI**: Built with React (Vite) featuring strict 2:3 aspect ratio movie posters, backdrop blur modal dialogues, watchlist persistence, and smooth GPU-accelerated micro-animations.
@@ -118,6 +119,7 @@ python run_app.py
 |---|---|---|
 | `GET` | `/health` | Health check & system diagnostics |
 | `GET` | `/genres` | List of available genres for filtering |
+| `GET` | `/trending` | Live global most watched & trending movies (weekly & monthly) |
 | `POST` | `/recommend` | Semantic vector search endpoint |
 
 #### Example `/recommend` Request:

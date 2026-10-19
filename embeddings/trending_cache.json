@@ -1,0 +1,1160 @@
+{
+  "week": {
+    "timestamp": 1792408369.0590832,
+    "updated_at": "2026-10-19 11:12:53 UTC",
+    "source": "Apple iTunes Global Charts",
+    "time_window": "week",
+    "total_found": 36,
+    "movies": [
+      {
+        "raw_title": "Spider-Man: Brand New Day (2026)",
+        "title": "Spider-Man: Brand New Day",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.988,
+        "match_percentage": 99,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.png",
+        "plot": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn't forgotten them.",
+        "director": "Destin Daniel Cretton",
+        "imdb_rating": "8.0",
+        "runtime": "145 min",
+        "actors": "Tom Holland, Zendaya, Mark Ruffalo",
+        "imdb_url": "https://www.imdb.com/title/tt22084616",
+        "rank": 1,
+        "trend_badge": "#1 Most Watched"
+      },
+      {
+        "raw_title": "Practical Magic 2 (2026)",
+        "title": "Practical Magic 2",
+        "year": "2026",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.976,
+        "match_percentage": 98,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d8/ec/a2/d8eca2fc-807c-c146-6818-bf085c851ab6/Practical_Magic_2_PREM_V_KA_TT_2000x3000_EN.png/600x900bb.png",
+        "plot": "Starring Sandra Bullock and Nicole Kidman, PRACTICAL MAGIC 2 returns to a world steeped in moonlit mischief and powerful ancestral magic, as the Owens sisters must confront the dark curse that threatens to unravel their family once and for all in a must-see cinematic event of fun, magic and mayhem.",
+        "director": "Susanne Bier",
+        "imdb_rating": null,
+        "runtime": "110 min",
+        "actors": "Sandra Bullock, Dianne Wiest, Stockard Channing",
+        "imdb_url": "https://www.imdb.com/title/tt32588798",
+        "rank": 2,
+        "trend_badge": "#2 Most Watched"
+      },
+      {
+        "raw_title": "Buddy (2026)",
+        "title": "Buddy",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.964,
+        "match_percentage": 97,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/bb/eb/57bbeb9a-7c80-667a-ad01-36e44781e245/Buddy_U00282026_U0029_iTunesStore_2000x3000_CoverArt.png/600x900bb.png",
+        "plot": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+        "director": "Casper Kelly",
+        "imdb_rating": "7.1",
+        "runtime": "96 min",
+        "actors": "Cristin Milioti, Delaney Quinn, Topher Grace",
+        "imdb_url": "https://www.imdb.com/title/tt37281055",
+        "rank": 3,
+        "trend_badge": "#3 Most Watched"
+      },
+      {
+        "raw_title": "Runner (2026)",
+        "title": "Runner",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.952,
+        "match_percentage": 96,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f9/fd/0f/f9fd0fee-e646-8a3b-33f4-ac0fd3158140/Runner-Title-Art-2000x3000.png/600x900bb.png",
+        "plot": "A former soldier (Alan Ritchson) is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner (Owen Wilson) the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+        "director": "Scott Waugh",
+        "imdb_rating": "6.6",
+        "runtime": "97 min",
+        "actors": "Alan Ritchson, Owen Wilson, Rodrigo Santoro",
+        "imdb_url": "https://www.imdb.com/title/tt31349844",
+        "rank": 4,
+        "trend_badge": "#4 Most Watched"
+      },
+      {
+        "raw_title": "The End of Oak Street (2026)",
+        "title": "The End of Oak Street",
+        "year": "2026",
+        "genres": [
+          "Thriller"
+        ],
+        "similarity_score": 0.94,
+        "match_percentage": 95,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/8e/52/b58e52f2-d414-d676-786e-ef092891da36/End_of_Oak_Street_PREM_V_KA_TT_2000x3000_300dpi_EN.png/600x900bb.png",
+        "plot": "When a cosmic anomaly shatters suburbia, one family is thrust into a high-stakes, reality-bending adventure where time collapses, chaos moves in next door, and survival depends on sticking together.",
+        "director": "David Robert Mitchell",
+        "imdb_rating": "6.5",
+        "runtime": "99 min",
+        "actors": "Anne Hathaway, Ewan McGregor, Maisy Stella",
+        "imdb_url": "https://www.imdb.com/title/tt27165187",
+        "rank": 5,
+        "trend_badge": "#5 Most Watched"
+      },
+      {
+        "raw_title": "The Invite (2026)",
+        "title": "The Invite",
+        "year": "2026",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.928,
+        "match_percentage": 94,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d3/0d/4c/d30d4cbd-888c-5784-5ff1-812c985f9ede/A24-TheInvite-Transactional-Movies-Cover.png/600x900bb.png",
+        "plot": "Joe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into hilariously unexpected places and emotional revelations. Have they reignited the spark or lit the match that burns it all down? Olivia Wilde (Don't Worry Darling, Booksmart) directs a side-splitting examination of the compromises sometimes required by adult life and the chance encounters that can shake us out of complacency. This delightfully charming comedy is anchored by a veteran ensemble starring Seth Rogen, Penélope Cruz and Edward Norton.",
+        "director": "Olivia Wilde",
+        "imdb_rating": "7.5",
+        "runtime": "107 min",
+        "actors": "Seth Rogen, Olivia Wilde, Penélope Cruz",
+        "imdb_url": "https://www.imdb.com/title/tt14173636",
+        "rank": 6,
+        "trend_badge": "#6 Most Watched"
+      },
+      {
+        "raw_title": "Insidious: Out of the Further (2026)",
+        "title": "Insidious: Out of the Further",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.916,
+        "match_percentage": 93,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c3/e4/5a/c3e45a67-bd8f-848e-b34d-b0d8b0ef99fc/SPE_INSIDIOUS_OUT_OF_THE_FURTHER_TH_PRE_WW_ARTWORK_EN-US_2000x3000_3U6QFC000008DU.jpg/600x900bb.png",
+        "plot": "In Insidious: Out of the Further, Amelia Eve stars as Gemma, a young mother raising her daughter in the house she grew up in who discovers she can travel into The Further, the purgatorial realm of lost souls at the heart of the Insidious universe. When something evil comes after her, Gemma discovers an ability that changes everything: she doesn't just enter The Further, she can bring what lives there back to the real world. Once the demons realize her power, our world becomes their playground.",
+        "director": "Jacob Chase",
+        "imdb_rating": "6.2",
+        "runtime": "106 min",
+        "actors": "Amelia Eve, Island Austin, Lin Shaye",
+        "imdb_url": "https://www.imdb.com/title/tt32393988",
+        "rank": 7,
+        "trend_badge": "#7 Most Watched"
+      },
+      {
+        "raw_title": "Hope (2026)",
+        "title": "Hope",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.904,
+        "match_percentage": 92,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e9/85/8b/e9858b8b-8883-3801-0cd1-470f0685e1a5/Neon_Hope_Poster_2000x3000_R1.png/600x900bb.png",
+        "plot": "In the small town of Hope Harbor, a group of police officers and hunters attempt to track down a mysterious creature wreaking havoc. What begins as a search for a wild animal becomes a catastrophe of cosmic proportions as they become prey for these otherworldly beings.",
+        "director": "Na Hong-jin",
+        "imdb_rating": "6.9",
+        "runtime": "160 min",
+        "actors": "Hwang Jung-min, Zo In-sung, Hoyeon",
+        "imdb_url": "https://www.imdb.com/title/tt27369017",
+        "rank": 8,
+        "trend_badge": "#8 Most Watched"
+      },
+      {
+        "raw_title": "Coyote vs. Acme (2026)",
+        "title": "Coyote vs. Acme",
+        "year": "2026",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.892,
+        "match_percentage": 91,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/b9/1a/9eb91a5c-41b5-d06a-f053-809d77037bd8/COYOTE_VS_ACME__Apple_poster_art_2000x3000.png/600x900bb.png",
+        "plot": "After ACME products fail Wile E. Coyote one too many times in his pursuit of the Roadrunner, Wile E. Coyote decides to hire a down-on-his-luck human attorney to sue the ACME Corporation, represented by Buddy Crane, the slick, formidable, legal counsel for profit-obsessed ACME.",
+        "director": "Dave Green",
+        "imdb_rating": "7.6",
+        "runtime": "103 min",
+        "actors": "Will Forte, Lana Condor, John Cena",
+        "imdb_url": "https://www.imdb.com/title/tt1756855",
+        "rank": 9,
+        "trend_badge": "#9 Most Watched"
+      },
+      {
+        "raw_title": "Obsession (2026) (2026)",
+        "title": "Obsession (2026)",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.88,
+        "match_percentage": 90,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/26/db/16/26db1681-d180-1d95-cb5d-7c6f3199e8fe/OBSESSION_PVOD_LSR_2000x3000_Poster.jpg/600x900bb.png",
+        "plot": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "director": "Curry Barker",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": null,
+        "rank": 10,
+        "trend_badge": "#10 Most Watched"
+      },
+      {
+        "raw_title": "Minions & Monsters (2026)",
+        "title": "Minions & Monsters",
+        "year": "2026",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.868,
+        "match_percentage": 89,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e1/8b/fd/e18bfd92-6134-5d01-561a-ff576fc03df6/tns.jfvslrom.jpg/600x900bb.png",
+        "plot": "Illumination expands its joyful Minions universe with a riotous chapter featuring all-new characters in the biggest global animated franchise in history. This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood as movie stars, lost everything, unleashed monsters onto the world and then banded together to try saving the planet from the mayhem they created.",
+        "director": "Pierre Coffin",
+        "imdb_rating": "6.3",
+        "runtime": "90 min",
+        "actors": "Pierre Coffin, Trey Parker, Allison Janney",
+        "imdb_url": "https://www.imdb.com/title/tt32890033",
+        "rank": 11,
+        "trend_badge": "#11 Most Watched"
+      },
+      {
+        "raw_title": "Disclosure Day (2026)",
+        "title": "Disclosure Day",
+        "year": "2026",
+        "genres": [
+          "Sci-Fi & Fantasy"
+        ],
+        "similarity_score": 0.856,
+        "match_percentage": 88,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c4/e1/7f/c4e17f16-e085-54d5-bc1d-7c99258bf053/UNI_DISCLOSURE_DAY_TH_ITUNES_EPO_WW_ARTWORK_EN_2000x3000_5F1LFI0000046N.png/600x900bb.png",
+        "plot": "If you found out we weren't alone, if someone showed you, proved it to you, would that frighten you? Now the truth belongs to seven billion people in an original event film created and directed by Steven Spielberg, from a screenplay by David Koepp, starring Emily Blunt, Josh O'Connor, Colin Firth, Eve Hewson, and Colman Domingo.",
+        "director": "Steven Spielberg",
+        "imdb_rating": "6.4",
+        "runtime": "145 min",
+        "actors": "Emily Blunt, Josh O&apos;Connor, Colin Firth",
+        "imdb_url": "https://www.imdb.com/title/tt15047880",
+        "rank": 12,
+        "trend_badge": "#12 Most Watched"
+      },
+      {
+        "raw_title": "The Housemaid (2025)",
+        "title": "The Housemaid",
+        "year": "2025",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.844,
+        "match_percentage": 87,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4f/99/7f/4f997f6b-0e1a-95cb-bf76-5690b33ebc14/TheHousemaid_iTunesStore_Movies_Cvr.jpg/600x900bb.png",
+        "plot": "THE HOUSEMAID is a wildly entertaining thriller starring Sydney Sweeney and Amanda Seyfried, based on the best- selling book. From director Paul Feig, the film plunges audiences into a twisted world where perfection is an illusion, and nothing is as it seems. Trying to escape her past, Millie (Sweeney) accepts a job as a live-in housemaid for the wealthy Nina (Seyfried) and Andrew Winchester (Brandon Sklenar). But what begins as a dream job quickly unravels into something far more dangerous — a sexy, seductive game of secrets, scandal, and power. Behind the Winchesters’ closed doors lies a world of shocking twists that will leave you guessing until the very end. WARNING: THIS FILM CONTAINS A SEQUENCE OF FLASHING LIGHTS WHICH MIGHT AFFECT CUSTOMERS WHO ARE SUSCEPTIBLE TO PHOTOSENSITIVE EPILEPSY.",
+        "director": "Paul Feig",
+        "imdb_rating": "6.7",
+        "runtime": "131 min",
+        "actors": "Sydney Sweeney, Amanda Seyfried, Brandon Sklenar",
+        "imdb_url": "https://www.imdb.com/title/tt27543632",
+        "rank": 13,
+        "trend_badge": "#13 Most Watched"
+      },
+      {
+        "raw_title": "PAW Patrol: The Dino Movie (2026)",
+        "title": "PAW Patrol: The Dino Movie",
+        "year": "2026",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.832,
+        "match_percentage": 86,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/b9/de/b1b9de57-d72f-eb90-4f9e-d8dc1fa6ad84/PawPatrolDinoMovie_EN_Full_Mech.jpg/600x900bb.png",
+        "plot": "After their ship gets caught in a mysterious storm, the PAW Patrol pups crash land on an uncharted tropical island filled with dinosaurs. They meet Rex, a pup who has been stranded on the island for years and has become an expert in all things dino-related. When the PAW Patrol's archrival, Mayor Humdinger, begins recklessly mining in hopes of exploiting the island for its natural resources, he inadvertently causes a huge, dormant volcano to erupt. The PAW Patrol pups are thrown into a series of high-stakes, dino-sized rescues bigger than anything they've done before, as they must stop Humdinger before everything on the island goes extinct.",
+        "director": "Cal Brunker",
+        "imdb_rating": "6.1",
+        "runtime": "88 min",
+        "actors": "Carter Young, Mckenna Grace, Terry Crews",
+        "imdb_url": "https://www.imdb.com/title/tt29356163",
+        "rank": 14,
+        "trend_badge": "#14 Most Watched"
+      },
+      {
+        "raw_title": "Tony (2026)",
+        "title": "Tony",
+        "year": "2026",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.82,
+        "match_percentage": 85,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/78/96/a4/7896a487-da45-708f-3b99-021a7bad0e94/TONVOD_36_DIGITAL_FINAL_2000x3000_V1.0.jpg/600x900bb.png",
+        "plot": "A 19-year-old Anthony Bourdain stumbles into the chaotic world of a Provincetown restaurant kitchen, setting off a summer that will shape the course of his life.  TONY captures the sun-soaked feeling of summer in this origin story of the voice that defined a generation.  Directed by Matt Johnson and anchored by Dominic Sessa, Antonio Banderas and a rowdy ensemble.",
+        "director": "Matt Johnson",
+        "imdb_rating": "7.6",
+        "runtime": "106 min",
+        "actors": "Dominic Sessa, Antonio Banderas, Emilia Jones",
+        "imdb_url": "https://www.imdb.com/title/tt33095251",
+        "rank": 15,
+        "trend_badge": "#15 Most Watched"
+      },
+      {
+        "raw_title": "Mutiny (2026)",
+        "title": "Mutiny",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.808,
+        "match_percentage": 84,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/c2/96/8ec29688-cdec-cf19-72eb-bc4506c16feb/Mutiny_iTunesStore_Movies_Cvr.png/600x900bb.png",
+        "plot": "From director Jean-François Richet (Plane), the intense action thriller Mutiny stars Jason Statham as former Royal Marine commando Cole Reed. After witnessing his billionaire boss's murder and being framed for the crime, Reed boards a cargo ship as a stowaway in search of answers. As the ship's crew of former mercenaries closes in, Reed launches a one-man crusade to avenge his boss's death, only to uncover an international conspiracy. Also starring Annabelle Wallis (The Mummy), Adrian Lester (The Day After Tomorrow), and Roland Møller (Skyscraper).",
+        "director": "Jean-François Richet",
+        "imdb_rating": "5.7",
+        "runtime": "95 min",
+        "actors": "Jason Statham, Chaneil Kular, Ramon Tikaram",
+        "imdb_url": "https://www.imdb.com/title/tt32338669",
+        "rank": 16,
+        "trend_badge": "#16 Most Watched"
+      },
+      {
+        "raw_title": "The Accountant 2 (2025)",
+        "title": "The Accountant 2",
+        "year": "2025",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.796,
+        "match_percentage": 83,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/70/55/65/70556562-2a81-cfcf-13f4-60d4c0e27577/2000x3000_Accountant2_en-US.jpg/600x900bb.png",
+        "plot": "Christian Wolff and brother Brax must work together to solve an old acquaintance’s murder with the help of U.S. Treasury Deputy Director Medina.",
+        "director": "Gavin O'Connor",
+        "imdb_rating": "6.6",
+        "runtime": "132 min",
+        "actors": "Ben Affleck, Jon Bernthal, Cynthia Addai-Robinson",
+        "imdb_url": "https://www.imdb.com/title/tt7068946",
+        "rank": 17,
+        "trend_badge": "#17 Most Watched"
+      },
+      {
+        "raw_title": "Colony (2026)",
+        "title": "Colony",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.784,
+        "match_percentage": 82,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9e/69/2a/9e692a53-4a5c-698c-a6d8-5a791c4bcdd7/Colony_2000x3000.png/600x900bb.png",
+        "plot": "Horror master Yeon Sang-ho (Train to Busan) directs a new Korean zombie thriller starring Gianna Jun and Koo Kyo-hwan. Professor Se-jeong (Jun) is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
+        "director": "Yeon Sang-ho",
+        "imdb_rating": "6.5",
+        "runtime": "123 min",
+        "actors": "Jun Ji-hyun, Koo Kyo-hwan, Ji Chang-wook",
+        "imdb_url": "https://www.imdb.com/title/tt34385135",
+        "rank": 18,
+        "trend_badge": "#18 Most Watched"
+      },
+      {
+        "raw_title": "Practical Magic (1998)",
+        "title": "Practical Magic",
+        "year": "1998",
+        "genres": [
+          "Romance"
+        ],
+        "similarity_score": 0.772,
+        "match_percentage": 81,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8b/22/19/8b221932-02fb-75ee-d118-0fbf27d8dfa9/Practical_Magic_4K_V_KA_TT_2000x3000_EN.png/600x900bb.png",
+        "plot": "Enchanting international superstars Sandra Bullock and Nicole Kidman sparkle in this wry, romantic tale of two sisters who discover the gift of Practical Magic. In a small, contemporary New England town, for two sisters from a family of witches, falling in love is the trickiest spell of all. They struggle to use their gift for magically guiding fate to overcome their family curse: The men they fall in love with are doomed to an untimely death!",
+        "director": "Griffin Dunne",
+        "imdb_rating": "6.4",
+        "runtime": "104 min",
+        "actors": "Sandra Bullock, Nicole Kidman, Stockard Channing",
+        "imdb_url": "https://www.imdb.com/title/tt0120791",
+        "rank": 19,
+        "trend_badge": "#19 Most Watched"
+      },
+      {
+        "raw_title": "The Fix (2026) (2026)",
+        "title": "The Fix (2026)",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.76,
+        "match_percentage": 80,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e7/df/8b/e7df8b4d-5863-8fb9-2fa2-1d980cd6d4ac/UNI_FIX_THE_TH_ITUNES_PVOD_WW_ARTWORK_EN_2000x3000_5L41DV00001212.jpg/600x900bb.png",
+        "plot": "After their mission in Afghanistan goes tragically wrong, a group of war-torn CIA operators enters the heart of Tehran to earn redemption by pulling off a daring rescue.",
+        "director": "Guy Moshe",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": null,
+        "rank": 20,
+        "trend_badge": "#20 Most Watched"
+      },
+      {
+        "raw_title": "Hocus Pocus (1993)",
+        "title": "Hocus Pocus",
+        "year": "1993",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.748,
+        "match_percentage": 79,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/55/a2/47/55a2476d-ac96-8b4f-73c2-798b96db171f/DIS_HOCUS_POCUS_REV_WW_ARTWORK_EN_2000x3000_1XX1U5000001VM.lsr/600x900bb.png",
+        "plot": "Hollywood superstar Bette Midler (Beaches) joins Sarah Jessica Parker (Honeymoon in Vegas) and Kathy Najimy (Sister Act) as three outlandishly wild witches who return from 17th Century Salem for a night of zany fun and comic chaos. After they're accidentally conjured up by some unsuspecting pranksters, the tricky 300-year-old trio sets out to cast a spell on the town and reclaim their youth - but first they must outwit three pesky kids who are determined to foil their scheme! Loaded with bewitching laughs and magical special effects, \"Hocus Pocus\" is an outrageous comedy that's sure to entertain everyone.",
+        "director": "Kenny Ortega",
+        "imdb_rating": "6.9",
+        "runtime": "96 min",
+        "actors": "Bette Midler, Sarah Jessica Parker, Kathy Najimy",
+        "imdb_url": "https://www.imdb.com/title/tt0107120",
+        "rank": 21,
+        "trend_badge": "#21 Most Watched"
+      },
+      {
+        "raw_title": "Scream 4 (2011)",
+        "title": "Scream 4",
+        "year": "2011",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.736,
+        "match_percentage": 78,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/13/74/5513749b-0ecc-59f2-141c-9201fe11a429/Scream4_Transactional-Movies-Cover.png/600x900bb.png",
+        "plot": "The original star-studded cast reunites a decade later in this  spine-chilling fourth installment of the $300M-grossing Scream franchise.  Sydney Prescott (Neve Campbell of The Craft), now the author of a self-help book, returns home to Woodsboro on the last stop   of her book tour.  There she reconnects with Sheriff Dewey (David Arquette of Never Been Kissed) and Gale (Courtney Cox of TV’s Friends), who are now married, as well as her cousin Jill (Emma Roberts of Valentine’s Day) and her Aunt Kate.  Unfortunately Sidney’s appearance also brings about the return of Ghostface, putting Sidney, Gale, and Dewey, along with Jill, her friends (including Hayden Panettiere of TV’s Heroes), and the whole town of Woodsboro in danger.",
+        "director": "Wes Craven",
+        "imdb_rating": "6.3",
+        "runtime": "111 min",
+        "actors": "Neve Campbell, Courteney Cox, David Arquette",
+        "imdb_url": "https://www.imdb.com/title/tt1262416",
+        "rank": 22,
+        "trend_badge": "#22 Most Watched"
+      },
+      {
+        "raw_title": "Backrooms (2026)",
+        "title": "Backrooms",
+        "year": "2026",
+        "genres": [
+          "Sci-Fi & Fantasy"
+        ],
+        "similarity_score": 0.724,
+        "match_percentage": 77,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a0/0f/7e/a00f7e26-44eb-447a-6f6e-d989aed836f2/A24-Backrooms-V-2000x3000.jpg/600x900bb.png",
+        "plot": "A strange doorway appears in the basement of a furniture showroom, leading to an endless network of interconnected rooms where time bends and the only thing scarier than getting lost is the sense that something is laying in wait. Directed by 20-year-old Kane Parsons, Backrooms transforms internet folklore into a real-world nightmare. Starring Chiwetel Ejiofor, Renate Reinsve and Mark Duplass.",
+        "director": "Kane Parsons",
+        "imdb_rating": "6.7",
+        "runtime": "126 min",
+        "actors": "Chiwetel Ejiofor, Renate Reinsve, Mark Duplass",
+        "imdb_url": "https://www.imdb.com/title/tt26657236",
+        "rank": 23,
+        "trend_badge": "#23 Most Watched"
+      },
+      {
+        "raw_title": "Pride & Prejudice (2005) (2005)",
+        "title": "Pride & Prejudice (2005)",
+        "year": "2005",
+        "genres": [
+          "Romance"
+        ],
+        "similarity_score": 0.712,
+        "match_percentage": 76,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video/ea/d8/f7/mzi.rjdleiwz.jpg/600x900bb.png",
+        "plot": "One of the greatest love stories of all time, Pride & Prejudice, comes to the screen in a glorious new adaptation starring Keira Knightley. When Elizabeth Bennett (Knightley) meets the handsome Mr. Darcy (Matthew MacFadyen), she believes he is the last man on earth she could ever marry. But as their lives become intertwined in an unexpected adventure, she finds herself captivated by the very person she swore to loathe for all eternity. Based on the beloved masterpiece by Jane Austen, it is the classic tale of love and misunderstanding that sparkles with romance, wit and emotional force. Critics are calling it \"Exhilarating. A joy from start to finish\" (Carina Chocano, Los Angeles Times).",
+        "director": "Joe Wright",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": "https://www.imdb.com/title/tt24819752",
+        "rank": 24,
+        "trend_badge": "#24 Most Watched"
+      },
+      {
+        "raw_title": "Halloween (1978)",
+        "title": "Halloween",
+        "year": "1978",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.7,
+        "match_percentage": 75,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/18/9f/cc/189fcc63-876e-5f12-3498-a1cc111543de/Halloween_iTunes_BoxArt_2000x3000.jpg/600x900bb.png",
+        "plot": "On a black and unholy Halloween night years ago, little Michael Myers brutally slaughtered his sister in cold blood. For the last fifteen years, the people of Haddonfield have rested easily, knowing that Michael was safely locked away in a mental hospital ... until tonight. Michael has escaped and he will soon return to the same quiet neighborhood to relive his grisly murder again. For this is a night of evil. Tonight is Halloween.",
+        "director": "John Carpenter",
+        "imdb_rating": "7.7",
+        "runtime": "91 min",
+        "actors": "Donald Pleasence, Jamie Lee Curtis, Tony Moran",
+        "imdb_url": "https://www.imdb.com/title/tt0077651",
+        "rank": 25,
+        "trend_badge": "#25 Most Watched"
+      },
+      {
+        "raw_title": "The Uprising (2026)",
+        "title": "The Uprising",
+        "year": "2026",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.688,
+        "match_percentage": 74,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/21/a2/f2/21a2f272-300b-2ac5-c896-6808d1804934/THE_UPRISING_ALLWINDOW_LSR_2000x3000_Poster.jpg/600x900bb.png",
+        "plot": "Andrew Garfield stars as the legendary leader of a ferocious rebellion against the tyranny of King Richard II. As war burns across England, he forms an army of the people to face the King's might in a fight for justice and survival.",
+        "director": "Paul Greengrass",
+        "imdb_rating": null,
+        "runtime": "127 min",
+        "actors": "Andrew Garfield, Jamie Bell, Stephen Dillane",
+        "imdb_url": "https://www.imdb.com/title/tt36983905",
+        "rank": 26,
+        "trend_badge": "#26 Most Watched"
+      },
+      {
+        "raw_title": "Michael (2026)",
+        "title": "Michael",
+        "year": "2026",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.676,
+        "match_percentage": 73,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/6f/02/966f02ff-4212-fafe-3c8c-fc03b4541ca3/Michael_iTunesStore_Movies_Cvr.png/600x900bb.png",
+        "plot": "Michael is the cinematic portrayal of the life and legacy of one of the most influential artists the world has ever known. The film tells the story of Michael Jackson's life beyond the music, tracing his journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world. Highlighting both his life off-stage and some of the most iconic performances from his early solo career, the film gives audiences a front-row seat to Michael Jackson as never before. This is where his story begins. Lionsgate presents, in association with Universal Pictures, a GK Films production, an Optimum production.",
+        "director": "Antoine Fuqua",
+        "imdb_rating": "7.4",
+        "runtime": "127 min",
+        "actors": "Jaafar Jackson, Nia Long, Colman Domingo",
+        "imdb_url": "https://www.imdb.com/title/tt11378946",
+        "rank": 27,
+        "trend_badge": "#27 Most Watched"
+      },
+      {
+        "raw_title": "Fall 2: Deadpoint (2026)",
+        "title": "Fall 2: Deadpoint",
+        "year": "2026",
+        "genres": [
+          "Thriller"
+        ],
+        "similarity_score": 0.664,
+        "match_percentage": 72,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/36/18/293618a3-a553-cf97-49b3-1e062b2ee655/FALL2_Deadpoint_iTunesStore_Movies_Cvr.png/600x900bb.png",
+        "plot": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+        "director": "Peter Spierig & Michael Spierig",
+        "imdb_rating": "5.7",
+        "runtime": "98 min",
+        "actors": "Harriet Slater, Arsema Thomas, Tom Brittney",
+        "imdb_url": "https://www.imdb.com/title/tt31192372",
+        "rank": 28,
+        "trend_badge": "#28 Most Watched"
+      },
+      {
+        "raw_title": "Sleepy Hollow (1999)",
+        "title": "Sleepy Hollow",
+        "year": "1999",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.652,
+        "match_percentage": 71,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video5/v4/e9/83/59/e9835970-6af6-df32-9c9a-076188e9bb2c/pr_source.lsr/600x900bb.png",
+        "plot": "In early colonial America, young policeman Ichabod Crane is sent to the fledgling settlement of New York City to investigate a series of ghoulish murders. On his arrival, the town council informs him that the 3 victims were killed in open ground, and the heads had disappeared - taken by a headless ghost that is supposedly responsible. Ichabod is unconvinced of this, but learns more about the ghostly horseman - it is the ghost of a Hessian sent by the British during the revolutionary war, and he was caught by redcoats and decapitated with his own sword. When Ichabod sees the ghost kill one of the town council members, his skepticism evaporates - and he soon discovers that the horseman's ghost has an unholy connection to Balthus Van Tassel, a wealthy farmer - and whose daughter Ichabod is falling in love with...",
+        "director": "Tim Burton",
+        "imdb_rating": "7.3",
+        "runtime": "105 min",
+        "actors": "Johnny Depp, Christina Ricci, Miranda Richardson",
+        "imdb_url": "https://www.imdb.com/title/tt0162661",
+        "rank": 29,
+        "trend_badge": "#29 Most Watched"
+      },
+      {
+        "raw_title": "30 Days of Night (2007)",
+        "title": "30 Days of Night",
+        "year": "2007",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.64,
+        "match_percentage": 70,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music/a8/8e/cf/mzi.ggikjwov.jpg/600x900bb.png",
+        "plot": "Josh Harnett (Black Dahlia, Pearl Harbor) crosses over to the dark side in this bone-chilling adaptation of the cult-hit graphic novel, brought to the screen in all its demonic glory. In a small Alaskan town, thirty days of night is a natural phenomenon. Very few outsiders visit, until a band of bloodthirsty, deathly pale vampires mark their arrival by savagely attacking sled dogs. But soon they find there are much more satisfying thirst-quenchers about: human beings. One by one, the townspeople succumb to a living nightmare, but a small group survives...at least for now. The vampires use the dark to their advantage, and surviving this cold hell is a game of cat and mouse...and screams.",
+        "director": "David Slade",
+        "imdb_rating": "6.6",
+        "runtime": "113 min",
+        "actors": "Josh Hartnett, Melissa George, Danny Huston",
+        "imdb_url": "https://www.imdb.com/title/tt0389722",
+        "rank": 30,
+        "trend_badge": "#30 Most Watched"
+      },
+      {
+        "raw_title": "The Sun Never Sets (2026)",
+        "title": "The Sun Never Sets",
+        "year": "2026",
+        "genres": [
+          "Romance"
+        ],
+        "similarity_score": 0.628,
+        "match_percentage": 69,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e1/6e/45/e16e45bc-b0e9-2318-97fe-f374de11b178/SunNeverSets_2000x3000_Poster.png/600x900bb.png",
+        "plot": "Wendy’s life is thrown into chaos when her boyfriend, Jack, who is older and divorced with children, insists they take space to evaluate the relationship. During their break, Wendy runs into her ex, Chuck, forcing them into a volatile triangle.",
+        "director": "Joe Swanberg",
+        "imdb_rating": "7.2",
+        "runtime": "102 min",
+        "actors": "Dakota Fanning, Anna Konkle, Jake Johnson",
+        "imdb_url": "https://www.imdb.com/title/tt37818327",
+        "rank": 31,
+        "trend_badge": "#31 Most Watched"
+      },
+      {
+        "raw_title": "The Nightmare Before Christmas (1993)",
+        "title": "The Nightmare Before Christmas",
+        "year": "1993",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.616,
+        "match_percentage": 68,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/c6/22/d1/c622d1a9-9f05-56c6-1ef6-5651582c4f47/Nightmare_Apple_CoverArt_LSR_2000x3000.lsr/600x900bb.png",
+        "plot": "Enter an extraordinary world filled with magic and wonder -- where every holiday has its own special land... and imaginative, one-of-a-kind characters! The Nightmare Before Christmas tells the heartfelt tale of Jack Skellington, the Pumpkin King of Halloween Town, and all things that go bump in the night. Bored with the same old tricks and treats, he yearns for something more, and soon stumbles upon the glorious magic of Christmas Town! Jack decides to bring this joyful holiday back to Halloween Town. But as his dream to fill Santa's shoes unravels, it's up to Sally, the rag doll who loves him, to stitch things back together. This critically acclaimed movie milestone captured the heart and imagination of audiences everywhere with its Academy Award-nominated stop-motion effects, engaging Grammy-nominated music, and the genius of Tim Burton (Batman, Planet of the Apes). The Nightmare Before Christmas -- a delightful treat the whole family will enjoy!",
+        "director": "Henry Selick",
+        "imdb_rating": "7.9",
+        "runtime": "76 min",
+        "actors": "Danny Elfman, Chris Sarandon, Catherine O&apos;Hara",
+        "imdb_url": "https://www.imdb.com/title/tt0107688",
+        "rank": 32,
+        "trend_badge": "#32 Most Watched"
+      },
+      {
+        "raw_title": "Clue (1985)",
+        "title": "Clue",
+        "year": "1985",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.604,
+        "match_percentage": 67,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/36/82/cb/3682cbd6-e316-91d5-08aa-df2f79c52f31/pr_source.lsr/600x900bb.png",
+        "plot": "Here is the murderously funny movie based on the world-famous Clue board game. Was it Colonel Mustard in the study with a gun? Miss Scarlet in the billiard room with the rope? Or was it Wadsworth the butler? Meet all the notorious suspects and discover all their foul play things. You'll love their dastardly doings as the bodies and the laughs pile up before your eyes.",
+        "director": "Jonathan Lynn",
+        "imdb_rating": "7.3",
+        "runtime": "94 min",
+        "actors": "Eileen Brennan, Tim Curry, Madeline Kahn",
+        "imdb_url": "https://www.imdb.com/title/tt0088930",
+        "rank": 33,
+        "trend_badge": "#33 Most Watched"
+      },
+      {
+        "raw_title": "Hamnet (2026)",
+        "title": "Hamnet",
+        "year": "2026",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.592,
+        "match_percentage": 66,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/f6/b5/d2f6b51c-1294-e0ea-0c78-bce4d03717bd/UNI_HAMNET_TH_ITUNES_MLNA_WW_ARTWORK_EN_2000x3000_5748IF00000NM7-R1.jpg/600x900bb.png",
+        "plot": "Hamnet tells the powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
+        "director": "Chloé Zhao",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": null,
+        "rank": 34,
+        "trend_badge": "#34 Most Watched"
+      },
+      {
+        "raw_title": "Clean Hands (2026)",
+        "title": "Clean Hands",
+        "year": "2026",
+        "genres": [
+          "Thriller"
+        ],
+        "similarity_score": 0.58,
+        "match_percentage": 65,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d0/27/ad/d027add3-b560-a77d-a022-8f22abc63e45/CleanHands_iTunes_Poster_2000x3000.png/600x900bb.png",
+        "plot": "Based on an unbelievable true story, Sergeant Kevin Simmers (Zach Braff) leads a taskforce waging war on drugs in Hagerstown, Maryland, a major stop on the \"Heroin Highway.\" At home, he’s a desperate father grappling with his 19-year-old daughter Brooke’s (Esther McGregor) escalating addiction from pain meds to heroin. As Kevin is forced to confront the failures of the system he dedicated his life to defending, together father and daughter fight for recovery, redemption, and hope.",
+        "director": "Jake Allyn",
+        "imdb_rating": null,
+        "runtime": "108 min",
+        "actors": "Zach Braff, Esther McGregor, Abigail Spencer",
+        "imdb_url": "https://www.imdb.com/title/tt36271247",
+        "rank": 35,
+        "trend_badge": "#35 Most Watched"
+      },
+      {
+        "raw_title": "The Rivals of Amziah King (2026)",
+        "title": "The Rivals of Amziah King",
+        "year": "2026",
+        "genres": [
+          "Thriller"
+        ],
+        "similarity_score": 0.568,
+        "match_percentage": 65,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1f/70/6c/1f706cb0-7088-3a9c-26f8-efc01c1fb2d8/BBS_ROAK_iTunes_P67_2000x3000_en.png/600x900bb.png",
+        "plot": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
+        "director": "Andrew Patterson",
+        "imdb_rating": "7.3",
+        "runtime": "130 min",
+        "actors": "Matthew McConaughey, Angelina LookingGlass, Kurt Russell",
+        "imdb_url": "https://www.imdb.com/title/tt27706593",
+        "rank": 36,
+        "trend_badge": "#36 Most Watched"
+      }
+    ]
+  },
+  "month": {
+    "timestamp": 1792408341.767097,
+    "updated_at": "2026-10-19 11:12:23 UTC",
+    "source": "Apple iTunes Global Charts",
+    "time_window": "month",
+    "total_found": 24,
+    "movies": [
+      {
+        "raw_title": "Spider-Man: Brand New Day (2026)",
+        "title": "Spider-Man: Brand New Day",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.988,
+        "match_percentage": 99,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.png",
+        "plot": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn't forgotten them.",
+        "director": "Destin Daniel Cretton",
+        "imdb_rating": "8.0",
+        "runtime": "145 min",
+        "actors": "Tom Holland, Zendaya, Mark Ruffalo",
+        "imdb_url": "https://www.imdb.com/title/tt22084616",
+        "rank": 1,
+        "trend_badge": "#1 Most Watched"
+      },
+      {
+        "raw_title": "Practical Magic 2 (2026)",
+        "title": "Practical Magic 2",
+        "year": "2026",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.976,
+        "match_percentage": 98,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d8/ec/a2/d8eca2fc-807c-c146-6818-bf085c851ab6/Practical_Magic_2_PREM_V_KA_TT_2000x3000_EN.png/600x900bb.png",
+        "plot": "Starring Sandra Bullock and Nicole Kidman, PRACTICAL MAGIC 2 returns to a world steeped in moonlit mischief and powerful ancestral magic, as the Owens sisters must confront the dark curse that threatens to unravel their family once and for all in a must-see cinematic event of fun, magic and mayhem.",
+        "director": "Susanne Bier",
+        "imdb_rating": null,
+        "runtime": "110 min",
+        "actors": "Sandra Bullock, Dianne Wiest, Stockard Channing",
+        "imdb_url": "https://www.imdb.com/title/tt32588798",
+        "rank": 2,
+        "trend_badge": "#2 Most Watched"
+      },
+      {
+        "raw_title": "Buddy (2026)",
+        "title": "Buddy",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.964,
+        "match_percentage": 97,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/bb/eb/57bbeb9a-7c80-667a-ad01-36e44781e245/Buddy_U00282026_U0029_iTunesStore_2000x3000_CoverArt.png/600x900bb.png",
+        "plot": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+        "director": "Casper Kelly",
+        "imdb_rating": "7.1",
+        "runtime": "96 min",
+        "actors": "Cristin Milioti, Delaney Quinn, Topher Grace",
+        "imdb_url": "https://www.imdb.com/title/tt37281055",
+        "rank": 3,
+        "trend_badge": "#3 Most Watched"
+      },
+      {
+        "raw_title": "Runner (2026)",
+        "title": "Runner",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.952,
+        "match_percentage": 96,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f9/fd/0f/f9fd0fee-e646-8a3b-33f4-ac0fd3158140/Runner-Title-Art-2000x3000.png/600x900bb.png",
+        "plot": "A former soldier (Alan Ritchson) is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner (Owen Wilson) the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+        "director": "Scott Waugh",
+        "imdb_rating": "6.6",
+        "runtime": "97 min",
+        "actors": "Alan Ritchson, Owen Wilson, Rodrigo Santoro",
+        "imdb_url": "https://www.imdb.com/title/tt31349844",
+        "rank": 4,
+        "trend_badge": "#4 Most Watched"
+      },
+      {
+        "raw_title": "The End of Oak Street (2026)",
+        "title": "The End of Oak Street",
+        "year": "2026",
+        "genres": [
+          "Thriller"
+        ],
+        "similarity_score": 0.94,
+        "match_percentage": 95,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b5/8e/52/b58e52f2-d414-d676-786e-ef092891da36/End_of_Oak_Street_PREM_V_KA_TT_2000x3000_300dpi_EN.png/600x900bb.png",
+        "plot": "When a cosmic anomaly shatters suburbia, one family is thrust into a high-stakes, reality-bending adventure where time collapses, chaos moves in next door, and survival depends on sticking together.",
+        "director": "David Robert Mitchell",
+        "imdb_rating": "6.5",
+        "runtime": "99 min",
+        "actors": "Anne Hathaway, Ewan McGregor, Maisy Stella",
+        "imdb_url": "https://www.imdb.com/title/tt27165187",
+        "rank": 5,
+        "trend_badge": "#5 Most Watched"
+      },
+      {
+        "raw_title": "The Invite (2026)",
+        "title": "The Invite",
+        "year": "2026",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.928,
+        "match_percentage": 94,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d3/0d/4c/d30d4cbd-888c-5784-5ff1-812c985f9ede/A24-TheInvite-Transactional-Movies-Cover.png/600x900bb.png",
+        "plot": "Joe and Angela’s marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into hilariously unexpected places and emotional revelations. Have they reignited the spark or lit the match that burns it all down? Olivia Wilde (Don't Worry Darling, Booksmart) directs a side-splitting examination of the compromises sometimes required by adult life and the chance encounters that can shake us out of complacency. This delightfully charming comedy is anchored by a veteran ensemble starring Seth Rogen, Penélope Cruz and Edward Norton.",
+        "director": "Olivia Wilde",
+        "imdb_rating": "7.5",
+        "runtime": "107 min",
+        "actors": "Seth Rogen, Olivia Wilde, Penélope Cruz",
+        "imdb_url": "https://www.imdb.com/title/tt14173636",
+        "rank": 6,
+        "trend_badge": "#6 Most Watched"
+      },
+      {
+        "raw_title": "Insidious: Out of the Further (2026)",
+        "title": "Insidious: Out of the Further",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.916,
+        "match_percentage": 93,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c3/e4/5a/c3e45a67-bd8f-848e-b34d-b0d8b0ef99fc/SPE_INSIDIOUS_OUT_OF_THE_FURTHER_TH_PRE_WW_ARTWORK_EN-US_2000x3000_3U6QFC000008DU.jpg/600x900bb.png",
+        "plot": "In Insidious: Out of the Further, Amelia Eve stars as Gemma, a young mother raising her daughter in the house she grew up in who discovers she can travel into The Further, the purgatorial realm of lost souls at the heart of the Insidious universe. When something evil comes after her, Gemma discovers an ability that changes everything: she doesn't just enter The Further, she can bring what lives there back to the real world. Once the demons realize her power, our world becomes their playground.",
+        "director": "Jacob Chase",
+        "imdb_rating": "6.2",
+        "runtime": "106 min",
+        "actors": "Amelia Eve, Island Austin, Lin Shaye",
+        "imdb_url": "https://www.imdb.com/title/tt32393988",
+        "rank": 7,
+        "trend_badge": "#7 Most Watched"
+      },
+      {
+        "raw_title": "Hope (2026)",
+        "title": "Hope",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.904,
+        "match_percentage": 92,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e9/85/8b/e9858b8b-8883-3801-0cd1-470f0685e1a5/Neon_Hope_Poster_2000x3000_R1.png/600x900bb.png",
+        "plot": "In the small town of Hope Harbor, a group of police officers and hunters attempt to track down a mysterious creature wreaking havoc. What begins as a search for a wild animal becomes a catastrophe of cosmic proportions as they become prey for these otherworldly beings.",
+        "director": "Na Hong-jin",
+        "imdb_rating": "6.9",
+        "runtime": "160 min",
+        "actors": "Hwang Jung-min, Zo In-sung, Hoyeon",
+        "imdb_url": "https://www.imdb.com/title/tt27369017",
+        "rank": 8,
+        "trend_badge": "#8 Most Watched"
+      },
+      {
+        "raw_title": "Coyote vs. Acme (2026)",
+        "title": "Coyote vs. Acme",
+        "year": "2026",
+        "genres": [
+          "Comedy"
+        ],
+        "similarity_score": 0.892,
+        "match_percentage": 91,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/b9/1a/9eb91a5c-41b5-d06a-f053-809d77037bd8/COYOTE_VS_ACME__Apple_poster_art_2000x3000.png/600x900bb.png",
+        "plot": "After ACME products fail Wile E. Coyote one too many times in his pursuit of the Roadrunner, Wile E. Coyote decides to hire a down-on-his-luck human attorney to sue the ACME Corporation, represented by Buddy Crane, the slick, formidable, legal counsel for profit-obsessed ACME.",
+        "director": "Dave Green",
+        "imdb_rating": "7.6",
+        "runtime": "103 min",
+        "actors": "Will Forte, Lana Condor, John Cena",
+        "imdb_url": "https://www.imdb.com/title/tt1756855",
+        "rank": 9,
+        "trend_badge": "#9 Most Watched"
+      },
+      {
+        "raw_title": "Obsession (2026) (2026)",
+        "title": "Obsession (2026)",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.88,
+        "match_percentage": 90,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/26/db/16/26db1681-d180-1d95-cb5d-7c6f3199e8fe/OBSESSION_PVOD_LSR_2000x3000_Poster.jpg/600x900bb.png",
+        "plot": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "director": "Curry Barker",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": null,
+        "rank": 10,
+        "trend_badge": "#10 Most Watched"
+      },
+      {
+        "raw_title": "Minions & Monsters (2026)",
+        "title": "Minions & Monsters",
+        "year": "2026",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.868,
+        "match_percentage": 89,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e1/8b/fd/e18bfd92-6134-5d01-561a-ff576fc03df6/tns.jfvslrom.jpg/600x900bb.png",
+        "plot": "Illumination expands its joyful Minions universe with a riotous chapter featuring all-new characters in the biggest global animated franchise in history. This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood as movie stars, lost everything, unleashed monsters onto the world and then banded together to try saving the planet from the mayhem they created.",
+        "director": "Pierre Coffin",
+        "imdb_rating": "6.3",
+        "runtime": "90 min",
+        "actors": "Pierre Coffin, Trey Parker, Allison Janney",
+        "imdb_url": "https://www.imdb.com/title/tt32890033",
+        "rank": 11,
+        "trend_badge": "#11 Most Watched"
+      },
+      {
+        "raw_title": "Disclosure Day (2026)",
+        "title": "Disclosure Day",
+        "year": "2026",
+        "genres": [
+          "Sci-Fi & Fantasy"
+        ],
+        "similarity_score": 0.856,
+        "match_percentage": 88,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c4/e1/7f/c4e17f16-e085-54d5-bc1d-7c99258bf053/UNI_DISCLOSURE_DAY_TH_ITUNES_EPO_WW_ARTWORK_EN_2000x3000_5F1LFI0000046N.png/600x900bb.png",
+        "plot": "If you found out we weren't alone, if someone showed you, proved it to you, would that frighten you? Now the truth belongs to seven billion people in an original event film created and directed by Steven Spielberg, from a screenplay by David Koepp, starring Emily Blunt, Josh O'Connor, Colin Firth, Eve Hewson, and Colman Domingo.",
+        "director": "Steven Spielberg",
+        "imdb_rating": "6.4",
+        "runtime": "145 min",
+        "actors": "Emily Blunt, Josh O&apos;Connor, Colin Firth",
+        "imdb_url": "https://www.imdb.com/title/tt15047880",
+        "rank": 12,
+        "trend_badge": "#12 Most Watched"
+      },
+      {
+        "raw_title": "The Housemaid (2025)",
+        "title": "The Housemaid",
+        "year": "2025",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.844,
+        "match_percentage": 87,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4f/99/7f/4f997f6b-0e1a-95cb-bf76-5690b33ebc14/TheHousemaid_iTunesStore_Movies_Cvr.jpg/600x900bb.png",
+        "plot": "THE HOUSEMAID is a wildly entertaining thriller starring Sydney Sweeney and Amanda Seyfried, based on the best- selling book. From director Paul Feig, the film plunges audiences into a twisted world where perfection is an illusion, and nothing is as it seems. Trying to escape her past, Millie (Sweeney) accepts a job as a live-in housemaid for the wealthy Nina (Seyfried) and Andrew Winchester (Brandon Sklenar). But what begins as a dream job quickly unravels into something far more dangerous — a sexy, seductive game of secrets, scandal, and power. Behind the Winchesters’ closed doors lies a world of shocking twists that will leave you guessing until the very end. WARNING: THIS FILM CONTAINS A SEQUENCE OF FLASHING LIGHTS WHICH MIGHT AFFECT CUSTOMERS WHO ARE SUSCEPTIBLE TO PHOTOSENSITIVE EPILEPSY.",
+        "director": "Paul Feig",
+        "imdb_rating": "6.7",
+        "runtime": "131 min",
+        "actors": "Sydney Sweeney, Amanda Seyfried, Brandon Sklenar",
+        "imdb_url": "https://www.imdb.com/title/tt27543632",
+        "rank": 13,
+        "trend_badge": "#13 Most Watched"
+      },
+      {
+        "raw_title": "PAW Patrol: The Dino Movie (2026)",
+        "title": "PAW Patrol: The Dino Movie",
+        "year": "2026",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.832,
+        "match_percentage": 86,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b1/b9/de/b1b9de57-d72f-eb90-4f9e-d8dc1fa6ad84/PawPatrolDinoMovie_EN_Full_Mech.jpg/600x900bb.png",
+        "plot": "After their ship gets caught in a mysterious storm, the PAW Patrol pups crash land on an uncharted tropical island filled with dinosaurs. They meet Rex, a pup who has been stranded on the island for years and has become an expert in all things dino-related. When the PAW Patrol's archrival, Mayor Humdinger, begins recklessly mining in hopes of exploiting the island for its natural resources, he inadvertently causes a huge, dormant volcano to erupt. The PAW Patrol pups are thrown into a series of high-stakes, dino-sized rescues bigger than anything they've done before, as they must stop Humdinger before everything on the island goes extinct.",
+        "director": "Cal Brunker",
+        "imdb_rating": "6.1",
+        "runtime": "88 min",
+        "actors": "Carter Young, Mckenna Grace, Terry Crews",
+        "imdb_url": "https://www.imdb.com/title/tt29356163",
+        "rank": 14,
+        "trend_badge": "#14 Most Watched"
+      },
+      {
+        "raw_title": "Tony (2026)",
+        "title": "Tony",
+        "year": "2026",
+        "genres": [
+          "Drama"
+        ],
+        "similarity_score": 0.82,
+        "match_percentage": 85,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/78/96/a4/7896a487-da45-708f-3b99-021a7bad0e94/TONVOD_36_DIGITAL_FINAL_2000x3000_V1.0.jpg/600x900bb.png",
+        "plot": "A 19-year-old Anthony Bourdain stumbles into the chaotic world of a Provincetown restaurant kitchen, setting off a summer that will shape the course of his life.  TONY captures the sun-soaked feeling of summer in this origin story of the voice that defined a generation.  Directed by Matt Johnson and anchored by Dominic Sessa, Antonio Banderas and a rowdy ensemble.",
+        "director": "Matt Johnson",
+        "imdb_rating": "7.6",
+        "runtime": "106 min",
+        "actors": "Dominic Sessa, Antonio Banderas, Emilia Jones",
+        "imdb_url": "https://www.imdb.com/title/tt33095251",
+        "rank": 15,
+        "trend_badge": "#15 Most Watched"
+      },
+      {
+        "raw_title": "Mutiny (2026)",
+        "title": "Mutiny",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.808,
+        "match_percentage": 84,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/c2/96/8ec29688-cdec-cf19-72eb-bc4506c16feb/Mutiny_iTunesStore_Movies_Cvr.png/600x900bb.png",
+        "plot": "From director Jean-François Richet (Plane), the intense action thriller Mutiny stars Jason Statham as former Royal Marine commando Cole Reed. After witnessing his billionaire boss's murder and being framed for the crime, Reed boards a cargo ship as a stowaway in search of answers. As the ship's crew of former mercenaries closes in, Reed launches a one-man crusade to avenge his boss's death, only to uncover an international conspiracy. Also starring Annabelle Wallis (The Mummy), Adrian Lester (The Day After Tomorrow), and Roland Møller (Skyscraper).",
+        "director": "Jean-François Richet",
+        "imdb_rating": "5.7",
+        "runtime": "95 min",
+        "actors": "Jason Statham, Chaneil Kular, Ramon Tikaram",
+        "imdb_url": "https://www.imdb.com/title/tt32338669",
+        "rank": 16,
+        "trend_badge": "#16 Most Watched"
+      },
+      {
+        "raw_title": "The Accountant 2 (2025)",
+        "title": "The Accountant 2",
+        "year": "2025",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.796,
+        "match_percentage": 83,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/70/55/65/70556562-2a81-cfcf-13f4-60d4c0e27577/2000x3000_Accountant2_en-US.jpg/600x900bb.png",
+        "plot": "Christian Wolff and brother Brax must work together to solve an old acquaintance’s murder with the help of U.S. Treasury Deputy Director Medina.",
+        "director": "Gavin O'Connor",
+        "imdb_rating": "6.6",
+        "runtime": "132 min",
+        "actors": "Ben Affleck, Jon Bernthal, Cynthia Addai-Robinson",
+        "imdb_url": "https://www.imdb.com/title/tt7068946",
+        "rank": 17,
+        "trend_badge": "#17 Most Watched"
+      },
+      {
+        "raw_title": "Colony (2026)",
+        "title": "Colony",
+        "year": "2026",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.784,
+        "match_percentage": 82,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9e/69/2a/9e692a53-4a5c-698c-a6d8-5a791c4bcdd7/Colony_2000x3000.png/600x900bb.png",
+        "plot": "Horror master Yeon Sang-ho (Train to Busan) directs a new Korean zombie thriller starring Gianna Jun and Koo Kyo-hwan. Professor Se-jeong (Jun) is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
+        "director": "Yeon Sang-ho",
+        "imdb_rating": "6.5",
+        "runtime": "123 min",
+        "actors": "Jun Ji-hyun, Koo Kyo-hwan, Ji Chang-wook",
+        "imdb_url": "https://www.imdb.com/title/tt34385135",
+        "rank": 18,
+        "trend_badge": "#18 Most Watched"
+      },
+      {
+        "raw_title": "Practical Magic (1998)",
+        "title": "Practical Magic",
+        "year": "1998",
+        "genres": [
+          "Romance"
+        ],
+        "similarity_score": 0.772,
+        "match_percentage": 81,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8b/22/19/8b221932-02fb-75ee-d118-0fbf27d8dfa9/Practical_Magic_4K_V_KA_TT_2000x3000_EN.png/600x900bb.png",
+        "plot": "Enchanting international superstars Sandra Bullock and Nicole Kidman sparkle in this wry, romantic tale of two sisters who discover the gift of Practical Magic. In a small, contemporary New England town, for two sisters from a family of witches, falling in love is the trickiest spell of all. They struggle to use their gift for magically guiding fate to overcome their family curse: The men they fall in love with are doomed to an untimely death!",
+        "director": "Griffin Dunne",
+        "imdb_rating": "6.4",
+        "runtime": "104 min",
+        "actors": "Sandra Bullock, Nicole Kidman, Stockard Channing",
+        "imdb_url": "https://www.imdb.com/title/tt0120791",
+        "rank": 19,
+        "trend_badge": "#19 Most Watched"
+      },
+      {
+        "raw_title": "The Fix (2026) (2026)",
+        "title": "The Fix (2026)",
+        "year": "2026",
+        "genres": [
+          "Action & Adventure"
+        ],
+        "similarity_score": 0.76,
+        "match_percentage": 80,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e7/df/8b/e7df8b4d-5863-8fb9-2fa2-1d980cd6d4ac/UNI_FIX_THE_TH_ITUNES_PVOD_WW_ARTWORK_EN_2000x3000_5L41DV00001212.jpg/600x900bb.png",
+        "plot": "After their mission in Afghanistan goes tragically wrong, a group of war-torn CIA operators enters the heart of Tehran to earn redemption by pulling off a daring rescue.",
+        "director": "Guy Moshe",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": null,
+        "rank": 20,
+        "trend_badge": "#20 Most Watched"
+      },
+      {
+        "raw_title": "Hocus Pocus (1993)",
+        "title": "Hocus Pocus",
+        "year": "1993",
+        "genres": [
+          "Kids & Family"
+        ],
+        "similarity_score": 0.748,
+        "match_percentage": 79,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/55/a2/47/55a2476d-ac96-8b4f-73c2-798b96db171f/DIS_HOCUS_POCUS_REV_WW_ARTWORK_EN_2000x3000_1XX1U5000001VM.lsr/600x900bb.png",
+        "plot": "Hollywood superstar Bette Midler (Beaches) joins Sarah Jessica Parker (Honeymoon in Vegas) and Kathy Najimy (Sister Act) as three outlandishly wild witches who return from 17th Century Salem for a night of zany fun and comic chaos. After they're accidentally conjured up by some unsuspecting pranksters, the tricky 300-year-old trio sets out to cast a spell on the town and reclaim their youth - but first they must outwit three pesky kids who are determined to foil their scheme! Loaded with bewitching laughs and magical special effects, \"Hocus Pocus\" is an outrageous comedy that's sure to entertain everyone.",
+        "director": "Kenny Ortega",
+        "imdb_rating": "6.9",
+        "runtime": "96 min",
+        "actors": "Bette Midler, Sarah Jessica Parker, Kathy Najimy",
+        "imdb_url": "https://www.imdb.com/title/tt0107120",
+        "rank": 21,
+        "trend_badge": "#21 Most Watched"
+      },
+      {
+        "raw_title": "Scream 4 (2011)",
+        "title": "Scream 4",
+        "year": "2011",
+        "genres": [
+          "Horror"
+        ],
+        "similarity_score": 0.736,
+        "match_percentage": 78,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/13/74/5513749b-0ecc-59f2-141c-9201fe11a429/Scream4_Transactional-Movies-Cover.png/600x900bb.png",
+        "plot": "The original star-studded cast reunites a decade later in this  spine-chilling fourth installment of the $300M-grossing Scream franchise.  Sydney Prescott (Neve Campbell of The Craft), now the author of a self-help book, returns home to Woodsboro on the last stop   of her book tour.  There she reconnects with Sheriff Dewey (David Arquette of Never Been Kissed) and Gale (Courtney Cox of TV’s Friends), who are now married, as well as her cousin Jill (Emma Roberts of Valentine’s Day) and her Aunt Kate.  Unfortunately Sidney’s appearance also brings about the return of Ghostface, putting Sidney, Gale, and Dewey, along with Jill, her friends (including Hayden Panettiere of TV’s Heroes), and the whole town of Woodsboro in danger.",
+        "director": "Wes Craven",
+        "imdb_rating": "6.3",
+        "runtime": "111 min",
+        "actors": "Neve Campbell, Courteney Cox, David Arquette",
+        "imdb_url": "https://www.imdb.com/title/tt1262416",
+        "rank": 22,
+        "trend_badge": "#22 Most Watched"
+      },
+      {
+        "raw_title": "Backrooms (2026)",
+        "title": "Backrooms",
+        "year": "2026",
+        "genres": [
+          "Sci-Fi & Fantasy"
+        ],
+        "similarity_score": 0.724,
+        "match_percentage": 77,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a0/0f/7e/a00f7e26-44eb-447a-6f6e-d989aed836f2/A24-Backrooms-V-2000x3000.jpg/600x900bb.png",
+        "plot": "A strange doorway appears in the basement of a furniture showroom, leading to an endless network of interconnected rooms where time bends and the only thing scarier than getting lost is the sense that something is laying in wait. Directed by 20-year-old Kane Parsons, Backrooms transforms internet folklore into a real-world nightmare. Starring Chiwetel Ejiofor, Renate Reinsve and Mark Duplass.",
+        "director": "Kane Parsons",
+        "imdb_rating": "6.7",
+        "runtime": "126 min",
+        "actors": "Chiwetel Ejiofor, Renate Reinsve, Mark Duplass",
+        "imdb_url": "https://www.imdb.com/title/tt26657236",
+        "rank": 23,
+        "trend_badge": "#23 Most Watched"
+      },
+      {
+        "raw_title": "Pride & Prejudice (2005) (2005)",
+        "title": "Pride & Prejudice (2005)",
+        "year": "2005",
+        "genres": [
+          "Romance"
+        ],
+        "similarity_score": 0.712,
+        "match_percentage": 76,
+        "poster": "https://is1-ssl.mzstatic.com/image/thumb/Video/ea/d8/f7/mzi.rjdleiwz.jpg/600x900bb.png",
+        "plot": "One of the greatest love stories of all time, Pride & Prejudice, comes to the screen in a glorious new adaptation starring Keira Knightley. When Elizabeth Bennett (Knightley) meets the handsome Mr. Darcy (Matthew MacFadyen), she believes he is the last man on earth she could ever marry. But as their lives become intertwined in an unexpected adventure, she finds herself captivated by the very person she swore to loathe for all eternity. Based on the beloved masterpiece by Jane Austen, it is the classic tale of love and misunderstanding that sparkles with romance, wit and emotional force. Critics are calling it \"Exhilarating. A joy from start to finish\" (Carina Chocano, Los Angeles Times).",
+        "director": "Joe Wright",
+        "imdb_rating": null,
+        "runtime": null,
+        "actors": null,
+        "imdb_url": "https://www.imdb.com/title/tt24819752",
+        "rank": 24,
+        "trend_badge": "#24 Most Watched"
+      }
+    ]
+  }
+}

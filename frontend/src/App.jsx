@@ -18,7 +18,8 @@ import {
   Play,
   Tv,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  Flame
 } from 'lucide-react';
 
 const API_BASE = (() => {
@@ -59,7 +60,14 @@ export default function App() {
       return [];
     }
   });
-  const [viewMode, setViewMode] = useState('recommendations'); // 'recommendations' | 'watchlist'
+
+  // Active View Mode & Trending State
+  const [viewMode, setViewMode] = useState('trending'); // 'trending' | 'recommendations' | 'watchlist'
+  const [trendingTimeWindow, setTrendingTimeWindow] = useState('week'); // 'week' | 'month'
+  const [trendingMovies, setTrendingMovies] = useState([]);
+  const [trendingLoading, setTrendingLoading] = useState(false);
+  const [trendingSource, setTrendingSource] = useState('Live Charts');
+  const [trendingUpdatedAt, setTrendingUpdatedAt] = useState('');
 
   // Save watchlist to localStorage
   useEffect(() => {
@@ -70,13 +78,37 @@ export default function App() {
     }
   }, [watchlist]);
 
-  // Initial Load: Check Health & Fetch Genres
+  // Initial Load: Check Health, Fetch Genres & Load Trending Movies
   useEffect(() => {
     checkHealth();
     loadGenres();
-    // Load initial default recommendations for instant rich view
-    handleRecommend("interstellar deep space and time dilation", FETCH_COUNT, 'All');
+    loadTrending('week', FETCH_COUNT);
   }, []);
+
+  const loadTrending = async (window = 'week', count = FETCH_COUNT) => {
+    setViewMode('trending');
+    setTrendingTimeWindow(window);
+    setCurrentPage(1);
+    setTrendingLoading(true);
+    setError(null);
+
+    try {
+      const res = await fetch(`${API_BASE}/trending?time_window=${window}&limit=${count}`);
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.detail || `Server error: ${res.status}`);
+      }
+      const data = await res.json();
+      setTrendingMovies(data.movies || []);
+      setTrendingSource(data.source || 'Live Charts');
+      setTrendingUpdatedAt(data.updated_at || '');
+    } catch (err) {
+      console.error('Error loading trending movies:', err);
+      setError(err.message || 'Failed to load trending movies.');
+    } finally {
+      setTrendingLoading(false);
+    }
+  };
 
   // Keyboard shortcut: Escape to close modal
   useEffect(() => {
@@ -187,7 +219,16 @@ export default function App() {
 
   // Sort movies according to selected sort option
   const sortedMovies = useMemo(() => {
-    const sourceList = viewMode === 'watchlist' ? watchlist : results;
+    let sourceList = [];
+    if (viewMode === 'watchlist') sourceList = watchlist;
+    else if (viewMode === 'trending') sourceList = trendingMovies;
+    else sourceList = results;
+
+    // In trending view sorted by match, retain exact #1, #2, #3 chart ranks!
+    if (viewMode === 'trending' && sortBy === 'match') {
+      return [...sourceList].sort((a, b) => (a.rank || 999) - (b.rank || 999));
+    }
+
     return [...sourceList].sort((a, b) => {
       if (sortBy === 'rating') {
         const rA = parseFloat(a.imdb_rating) || 0;
@@ -202,7 +243,7 @@ export default function App() {
       // default: similarity match percentage
       return (b.match_percentage || 0) - (a.match_percentage || 0);
     });
-  }, [results, watchlist, viewMode, sortBy]);
+  }, [results, watchlist, trendingMovies, viewMode, sortBy]);
 
   // Symmetrical Pagination: exactly 12 movies per page
   const totalPages = Math.max(1, Math.ceil(sortedMovies.length / MOVIES_PER_PAGE));
@@ -235,7 +276,7 @@ export default function App() {
       {/* Navbar */}
       <header className="navbar">
         <div className="navbar-inner">
-          <a href="#" className="brand" onClick={() => setViewMode('recommendations')}>
+          <a href="#" className="brand" onClick={() => loadTrending('week')}>
             <div className="brand-icon-wrapper">
               <Film size={22} color="#ffffff" />
             </div>
@@ -246,6 +287,35 @@ export default function App() {
           </a>
 
           <div className="navbar-actions">
+            {/* View Mode Switcher Tabs */}
+            <div className="nav-mode-tabs">
+              <button 
+                type="button"
+                className={`nav-mode-tab ${viewMode === 'trending' ? 'trending-active' : ''}`}
+                onClick={() => {
+                  setViewMode('trending');
+                  if (trendingMovies.length === 0) loadTrending('week');
+                }}
+              >
+                <Flame size={15} />
+                <span>Most Watched</span>
+              </button>
+
+              <button 
+                type="button"
+                className={`nav-mode-tab ${viewMode === 'recommendations' ? 'active' : ''}`}
+                onClick={() => {
+                  setViewMode('recommendations');
+                  if (results.length === 0) {
+                    handleRecommend("space exploration and mind bending paradox", FETCH_COUNT, selectedGenre);
+                  }
+                }}
+              >
+                <Sparkles size={15} />
+                <span>AI Vibe Match</span>
+              </button>
+            </div>
+
             <div className="status-pill" title="FastAPI & Pinecone Vector Index Status">
               <span className={`status-dot ${backendHealth.live ? '' : 'offline'}`} />
               <span>
@@ -256,8 +326,9 @@ export default function App() {
             </div>
 
             <button 
-              className="nav-watchlist-btn"
-              onClick={() => setViewMode(prev => prev === 'watchlist' ? 'recommendations' : 'watchlist')}
+              type="button"
+              className={`nav-watchlist-btn ${viewMode === 'watchlist' ? 'active' : ''}`}
+              onClick={() => setViewMode(prev => prev === 'watchlist' ? 'trending' : 'watchlist')}
             >
               <Bookmark size={16} />
               <span>My Watchlist</span>
@@ -352,6 +423,29 @@ export default function App() {
         {/* Toolbar: Filters & Controls */}
         <section className="controls-bar">
           <div className="controls-left">
+            {viewMode === 'trending' && (
+              <div className="time-window-toggle">
+                <button 
+                  type="button"
+                  className={`time-window-btn ${trendingTimeWindow === 'week' ? 'active' : ''}`}
+                  onClick={() => loadTrending('week')}
+                  title="Most watched films globally this week"
+                >
+                  <Flame size={13} />
+                  <span>This Week</span>
+                </button>
+                <button 
+                  type="button"
+                  className={`time-window-btn ${trendingTimeWindow === 'month' ? 'active' : ''}`}
+                  onClick={() => loadTrending('month')}
+                  title="Top watched films globally this month"
+                >
+                  <Calendar size={13} />
+                  <span>This Month</span>
+                </button>
+              </div>
+            )}
+
             <div className="control-group">
               <Filter size={15} color="#94a3b8" />
               <span className="control-label">Genre Filter:</span>
@@ -361,7 +455,9 @@ export default function App() {
                 onChange={(e) => {
                   const val = e.target.value;
                   setSelectedGenre(val);
-                  if (activeQuery) handleRecommend(activeQuery, FETCH_COUNT, val);
+                  if (viewMode === 'recommendations' && activeQuery) {
+                    handleRecommend(activeQuery, FETCH_COUNT, val);
+                  }
                 }}
               >
                 {genres.map(g => (
@@ -380,7 +476,7 @@ export default function App() {
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
               >
-                <option value="match">Semantic Match (%)</option>
+                <option value="match">{viewMode === 'trending' ? 'Chart Rank (#1 Top)' : 'Semantic Match (%)'}</option>
                 <option value="rating">IMDb Rating</option>
                 <option value="year">Release Year (Newest)</option>
               </select>
@@ -394,12 +490,20 @@ export default function App() {
             <h2 className="results-title">
               {viewMode === 'watchlist' ? (
                 <>📌 Your Watchlist</>
+              ) : viewMode === 'trending' ? (
+                <>🔥 Most Watched Movies ({trendingTimeWindow === 'week' ? 'This Week' : 'This Month'})</>
               ) : activeQuery ? (
                 <>🎯 Recommendations for: <span className="results-query-highlight">"{activeQuery}"</span></>
               ) : (
                 <>✨ Featured Recommendations</>
               )}
             </h2>
+            {viewMode === 'trending' && (
+              <p className="trending-subtitle">
+                <span>Updated continuously from global streaming & box office charts</span>
+                {trendingSource && <span className="trending-source-badge">• {trendingSource}</span>}
+              </p>
+            )}
           </div>
           <span className="results-count-badge">
             {viewMode === 'watchlist' 
@@ -442,7 +546,7 @@ export default function App() {
 
         {/* Movie Grid (Strict 12 Symmetrical Recommendations) */}
         <div className="movies-grid">
-          {loading ? (
+          {(viewMode === 'trending' ? trendingLoading : loading) ? (
             // Shimmer Skeleton Loaders preserving exact 2:3 proportions
             Array.from({ length: MOVIES_PER_PAGE }).map((_, i) => (
               <div key={i} className="skeleton-card">
@@ -494,10 +598,17 @@ export default function App() {
 
                     {/* Top Floating Badges */}
                     <div className="poster-top-bar">
-                      <div className={`match-badge ${matchPct >= 80 ? 'high' : 'mid'}`}>
-                        <TrendingUp size={12} />
-                        <span>{matchPct}% Match</span>
-                      </div>
+                      {movie.trend_badge ? (
+                        <div className={`trend-badge rank-${Math.min(movie.rank || 4, 4)}`}>
+                          <Flame size={12} />
+                          <span>{movie.trend_badge}</span>
+                        </div>
+                      ) : (
+                        <div className={`match-badge ${matchPct >= 80 ? 'high' : 'mid'}`}>
+                          <TrendingUp size={12} />
+                          <span>{matchPct}% Match</span>
+                        </div>
+                      )}
 
                       <button
                         className={`watchlist-btn ${inWatchlist ? 'active' : ''}`}
@@ -546,11 +657,22 @@ export default function App() {
                     {/* Card Actions Footer */}
                     <div className="card-footer" onClick={(e) => e.stopPropagation()}>
                       <button 
+                        type="button"
                         className="detail-btn"
                         onClick={() => setSelectedMovie(movie)}
                       >
                         <Info size={14} />
                         <span>Details</span>
+                      </button>
+
+                      <button 
+                        type="button"
+                        className="card-similar-btn"
+                        onClick={() => handleFindSimilar(movie)}
+                        title="Discover movies with similar mood and plot"
+                      >
+                        <Sparkles size={13} />
+                        <span>Similar</span>
                       </button>
 
                       {movie.imdb_url && (
@@ -653,10 +775,17 @@ export default function App() {
               <h2 className="modal-title">{selectedMovie.title}</h2>
 
               <div className="modal-meta-row">
-                <div className="match-badge high">
-                  <TrendingUp size={13} />
-                  <span>{selectedMovie.match_percentage}% Semantic Match</span>
-                </div>
+                {selectedMovie.trend_badge ? (
+                  <div className={`trend-badge rank-${Math.min(selectedMovie.rank || 4, 4)}`}>
+                    <Flame size={13} />
+                    <span>{selectedMovie.trend_badge}</span>
+                  </div>
+                ) : (
+                  <div className="match-badge high">
+                    <TrendingUp size={13} />
+                    <span>{selectedMovie.match_percentage}% Semantic Match</span>
+                  </div>
+                )}
 
                 {selectedMovie.imdb_rating && (
                   <div className="meta-pill imdb">
