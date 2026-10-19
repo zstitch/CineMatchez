@@ -13,25 +13,72 @@ if sys.platform == "win32":
     except Exception:
         pass
 
+def get_python_executable(base_dir):
+    """
+    Finds the best Python interpreter with all required backend libraries installed.
+    Tests importing backend libraries to ensure it is not blocked by Windows Smart App Control.
+    """
+    candidates = []
+
+    # 1. Check Anaconda / Conda
+    user_home = os.path.expanduser("~")
+    for conda_p in [
+        os.path.join(user_home, "anaconda3", "python.exe"),
+        r"C:\Users\zscab\anaconda3\python.exe",
+        os.path.join(user_home, "miniconda3", "python.exe"),
+    ]:
+        if os.path.isfile(conda_p) and conda_p not in candidates:
+            candidates.append(conda_p)
+
+    # 2. Check Virtual Environments
+    for venv_sub in ["venv", ".venv"]:
+        v_py = os.path.join(base_dir, venv_sub, "Scripts", "python.exe") if sys.platform == "win32" else os.path.join(base_dir, venv_sub, "bin", "python")
+        if os.path.isfile(v_py) and v_py not in candidates:
+            candidates.append(v_py)
+
+    # 3. Current running interpreter
+    if sys.executable not in candidates:
+        candidates.append(sys.executable)
+
+    for py in candidates:
+        try:
+            res = subprocess.run(
+                [py, "-c", "import numpy.random, fastapi, pinecone"],
+                cwd=base_dir,
+                capture_output=True,
+                text=True,
+                timeout=8
+            )
+            if res.returncode == 0:
+                return py
+        except Exception:
+            continue
+
+    return sys.executable
+
 def main():
     print("=" * 60)
     print("🎬 Starting CineMatchez (Smart Movie Recommender)")
     print("=" * 60)
 
-
     base_dir = os.path.dirname(os.path.abspath(__file__))
     frontend_dir = os.path.join(base_dir, "frontend")
+    python_exe = get_python_executable(base_dir)
 
     # 1. Start FastAPI Backend
-    print("\n[1/2] 🚀 Launching FastAPI Backend on http://127.0.0.1:8000 ...")
+    print(f"\n[1/2] 🚀 Launching FastAPI Backend on http://127.0.0.1:8000 ...")
+    print(f"      (Using Python: {python_exe})")
     backend_proc = subprocess.Popen(
-        [sys.executable, "-m", "uvicorn", "backend.app:app", "--host", "127.0.0.1", "--port", "8000"],
+        [python_exe, "-m", "uvicorn", "backend.app:app", "--host", "127.0.0.1", "--port", "8000"],
         cwd=base_dir
     )
 
     # Wait for backend to be ready
     backend_ready = False
-    for _ in range(30):
+    for _ in range(35):
+        if backend_proc.poll() is not None:
+            print("      ❌ Backend process crashed during startup!")
+            break
         try:
             r = requests.get("http://127.0.0.1:8000/health", timeout=1)
             if r.status_code == 200:
@@ -50,7 +97,7 @@ def main():
     if use_legacy:
         print("\n[2/2] 🌐 Launching Legacy Streamlit Web UI on http://localhost:8501 ...")
         frontend_proc = subprocess.Popen(
-            [sys.executable, "-m", "streamlit", "run", "backend/streamlit_app.py", "--server.port", "8501"],
+            [python_exe, "-m", "streamlit", "run", "backend/streamlit_app.py", "--server.port", "8501"],
             cwd=base_dir
         )
         print("\n✨ Legacy UI running! Open http://localhost:8501 in your browser.")
